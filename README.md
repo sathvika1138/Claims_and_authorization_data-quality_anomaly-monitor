@@ -1,1 +1,0 @@
-# Claims_and_authorization_data-quality_anomaly-monitor
