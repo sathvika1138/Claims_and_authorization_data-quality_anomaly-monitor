@@ -1,0 +1,13 @@
+procedure_code,description,requires_auth,typical_min,typical_max
+99213,Office visit,False,800,2500
+99214,Office visit (complex),False,1500,4000
+80053,Blood test panel,False,300,1200
+71046,Chest X-ray,False,500,2000
+93000,ECG,False,400,1500
+70553,MRI brain,True,8000,25000
+72148,MRI spine,True,8000,22000
+74177,CT abdomen,True,6000,18000
+27447,Knee replacement,True,90000,250000
+47562,Gallbladder surgery,True,50000,140000
+66984,Cataract surgery,True,25000,70000
+59510,Caesarean delivery,True,40000,120000

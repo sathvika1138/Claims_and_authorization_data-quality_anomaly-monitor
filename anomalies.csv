@@ -1,0 +1,953 @@
+record_id,rule_id,rule_name,severity,provider_id,money_at_risk,reason
+CLM0000019,R1,Missing required field,High,PRV003,1117.4,Missing required field: member_id.
+CLM0000026,R1,Missing required field,High,PRV028,9707.63,Missing required field: diagnosis_code.
+CLM0000272,R1,Missing required field,High,PRV024,1414.72,Missing required field: member_id.
+CLM0000276,R1,Missing required field,High,PRV025,9123.48,Missing required field: service_date.
+CLM0000285,R1,Missing required field,High,PRV024,1100.33,Missing required field: member_id.
+CLM0000235,R1,Missing required field,High,PRV024,633.98,Missing required field: diagnosis_code.
+CLM0000225,R1,Missing required field,High,PRV039,1427.52,Missing required field: member_id.
+CLM0000353,R1,Missing required field,High,PRV016,9591.93,Missing required field: diagnosis_code.
+CLM0000375,R1,Missing required field,High,PRV035,878.89,Missing required field: member_id.
+CLM0000339,R1,Missing required field,High,PRV012,3751.61,Missing required field: diagnosis_code.
+CLM0000447,R1,Missing required field,High,PRV027,15453.1,Missing required field: member_id.
+CLM0000427,R1,Missing required field,High,PRV026,21296.16,Missing required field: member_id.
+CLM0000539,R1,Missing required field,High,PRV040,1199.79,Missing required field: service_date.
+CLM0000542,R1,Missing required field,High,PRV018,19614.5,Missing required field: service_date.
+CLM0000505,R1,Missing required field,High,PRV006,1277.83,Missing required field: member_id.
+CLM0000582,R1,Missing required field,High,PRV020,698.05,Missing required field: diagnosis_code.
+CLM0000623,R1,Missing required field,High,PRV032,1079.21,Missing required field: diagnosis_code.
+CLM0000571,R1,Missing required field,High,PRV028,1834.85,Missing required field: member_id.
+CLM0000598,R1,Missing required field,High,PRV010,1530.28,Missing required field: diagnosis_code.
+CLM0000685,R1,Missing required field,High,PRV001,7890.16,Missing required field: diagnosis_code.
+CLM0000677,R1,Missing required field,High,PRV032,1035.32,Missing required field: service_date.
+CLM0000716,R1,Missing required field,High,PRV017,20234.01,Missing required field: service_date.
+CLM0000695,R1,Missing required field,High,PRV038,1582.61,Missing required field: service_date.
+CLM0000831,R1,Missing required field,High,PRV013,1718.47,Missing required field: member_id.
+CLM0000886,R1,Missing required field,High,PRV027,2077.54,Missing required field: diagnosis_code.
+CLM0000880,R1,Missing required field,High,PRV036,2184.98,Missing required field: service_date.
+CLM0000911,R1,Missing required field,High,PRV032,1949.84,Missing required field: diagnosis_code.
+CLM0001031,R1,Missing required field,High,PRV014,1305.89,Missing required field: member_id.
+CLM0001037,R1,Missing required field,High,PRV033,11537.27,Missing required field: diagnosis_code.
+CLM0000981,R1,Missing required field,High,PRV021,55556.92,Missing required field: service_date.
+CLM0000976,R1,Missing required field,High,PRV026,78581.24,Missing required field: service_date.
+CLM0001058,R1,Missing required field,High,PRV007,537.48,Missing required field: diagnosis_code.
+CLM0001105,R1,Missing required field,High,PRV023,978.3,Missing required field: member_id.
+CLM0001191,R1,Missing required field,High,PRV017,639.87,Missing required field: service_date.
+CLM0001182,R1,Missing required field,High,PRV022,1468.54,Missing required field: member_id.
+CLM0001324,R1,Missing required field,High,PRV007,59091.86,Missing required field: service_date.
+CLM0001278,R1,Missing required field,High,PRV007,1275.86,Missing required field: diagnosis_code.
+CLM0001272,R1,Missing required field,High,PRV009,1508.46,Missing required field: diagnosis_code.
+CLM0001347,R1,Missing required field,High,PRV030,1026.56,Missing required field: diagnosis_code.
+CLM0001330,R1,Missing required field,High,PRV037,15452.08,Missing required field: member_id.
+CLM0001395,R1,Missing required field,High,PRV025,188699.8,Missing required field: service_date.
+CLM0001510,R1,Missing required field,High,PRV006,411.77,Missing required field: service_date.
+CLM0001521,R1,Missing required field,High,PRV040,434.53,Missing required field: service_date.
+CLM0001458,R1,Missing required field,High,PRV020,652.37,Missing required field: member_id.
+CLM0001495,R1,Missing required field,High,PRV018,687.03,Missing required field: service_date.
+CLM0001484,R1,Missing required field,High,PRV007,1713.21,Missing required field: diagnosis_code.
+CLM0001476,R1,Missing required field,High,PRV039,1866.35,Missing required field: diagnosis_code.
+CLM0001586,R1,Missing required field,High,PRV030,1451.53,Missing required field: diagnosis_code.
+CLM0001540,R1,Missing required field,High,PRV003,1255.43,Missing required field: service_date.
+CLM0001533,R1,Missing required field,High,PRV032,66644.42,Missing required field: diagnosis_code.
+CLM0001620,R1,Missing required field,High,PRV021,3719.37,Missing required field: diagnosis_code.
+CLM0001675,R1,Missing required field,High,PRV032,87888.03,Missing required field: diagnosis_code.
+CLM0001658,R1,Missing required field,High,PRV020,1647.77,Missing required field: member_id.
+CLM0001829,R1,Missing required field,High,PRV029,50724.93,Missing required field: service_date.
+CLM0001771,R1,Missing required field,High,PRV004,1715.72,Missing required field: service_date.
+CLM0001909,R1,Missing required field,High,PRV010,585.43,Missing required field: member_id.
+CLM0001908,R1,Missing required field,High,PRV034,154828.07,Missing required field: member_id.
+CLM0001920,R1,Missing required field,High,PRV009,741.24,Missing required field: service_date.
+CLM0001913,R1,Missing required field,High,PRV012,1823.93,Missing required field: diagnosis_code.
+CLM0001888,R1,Missing required field,High,PRV011,139311.01,Missing required field: member_id.
+CLM0001892,R1,Missing required field,High,PRV010,1074.31,Missing required field: member_id.
+CLM0001960,R1,Missing required field,High,PRV026,1171.3,Missing required field: service_date.
+CLM0002062,R1,Missing required field,High,PRV005,16734.27,Missing required field: service_date.
+CLM0002010,R1,Missing required field,High,PRV011,2244.05,Missing required field: service_date.
+CLM0002117,R1,Missing required field,High,PRV021,1060.4,Missing required field: member_id.
+CLM0002161,R1,Missing required field,High,PRV023,2724.45,Missing required field: diagnosis_code.
+CLM0002192,R1,Missing required field,High,PRV009,53328.93,Missing required field: diagnosis_code.
+CLM0002195,R1,Missing required field,High,PRV031,1819.49,Missing required field: diagnosis_code.
+CLM0002368,R1,Missing required field,High,PRV018,350.09,Missing required field: member_id.
+CLM0002347,R1,Missing required field,High,PRV012,64394.36,Missing required field: diagnosis_code.
+CLM0002296,R1,Missing required field,High,PRV023,3331.49,Missing required field: member_id.
+CLM0002288,R1,Missing required field,High,PRV022,19121.18,Missing required field: diagnosis_code.
+CLM0002300,R1,Missing required field,High,PRV005,87123.63,Missing required field: service_date.
+CLM0002324,R1,Missing required field,High,PRV012,679.52,Missing required field: member_id.
+CLM0002372,R1,Missing required field,High,PRV001,2061.61,Missing required field: service_date.
+CLM0002441,R1,Missing required field,High,PRV020,685.38,Missing required field: diagnosis_code.
+CLM0002546,R1,Missing required field,High,PRV016,1071.05,Missing required field: diagnosis_code.
+CLM0002466,R1,Missing required field,High,PRV040,667.68,Missing required field: service_date.
+CLM0002469,R1,Missing required field,High,PRV039,363.69,Missing required field: diagnosis_code.
+CLM0002525,R1,Missing required field,High,PRV013,1686.37,Missing required field: member_id.
+CLM0002590,R1,Missing required field,High,PRV012,6739.35,Missing required field: diagnosis_code.
+CLM0002579,R1,Missing required field,High,PRV031,1974.76,Missing required field: service_date.
+CLM0002600,R1,Missing required field,High,PRV030,8345.58,Missing required field: member_id.
+CLM0002626,R1,Missing required field,High,PRV010,142811.78,Missing required field: diagnosis_code.
+CLM0002607,R1,Missing required field,High,PRV028,1485.89,Missing required field: diagnosis_code.
+CLM0002720,R1,Missing required field,High,PRV028,1620.89,Missing required field: diagnosis_code.
+CLM0002691,R1,Missing required field,High,PRV016,12461.05,Missing required field: service_date.
+CLM0002766,R1,Missing required field,High,PRV036,167438.05,Missing required field: diagnosis_code.
+CLM0002746,R1,Missing required field,High,PRV040,1471.55,Missing required field: service_date.
+CLM0002749,R1,Missing required field,High,PRV006,11989.79,Missing required field: diagnosis_code.
+CLM0002801,R1,Missing required field,High,PRV036,3235.79,Missing required field: diagnosis_code.
+CLM0002949,R1,Missing required field,High,PRV003,12730.08,Missing required field: member_id.
+CLM0002931,R1,Missing required field,High,PRV002,2571.85,Missing required field: member_id.
+CLM0002960,R1,Missing required field,High,PRV007,2083.86,Missing required field: service_date.
+CLM0002964,R1,Missing required field,High,PRV032,733.79,Missing required field: service_date.
+CLM0003112,R1,Missing required field,High,PRV020,3272.45,Missing required field: member_id.
+CLM0003017,R1,Missing required field,High,PRV020,964.16,Missing required field: member_id.
+CLM0003058,R1,Missing required field,High,PRV004,1876.48,Missing required field: service_date.
+CLM0003090,R1,Missing required field,High,PRV015,1971.98,Missing required field: service_date.
+CLM0003209,R1,Missing required field,High,PRV002,2107.62,Missing required field: diagnosis_code.
+CLM0003137,R1,Missing required field,High,PRV006,1698.45,Missing required field: service_date.
+CLM0003231,R1,Missing required field,High,PRV032,2029.02,Missing required field: service_date.
+CLM0003243,R1,Missing required field,High,PRV034,2717.8,Missing required field: diagnosis_code.
+CLM0003306,R1,Missing required field,High,PRV001,2315.83,Missing required field: member_id.
+CLM0003277,R1,Missing required field,High,PRV010,588.71,Missing required field: service_date.
+CLM0003424,R1,Missing required field,High,PRV006,57376.86,Missing required field: diagnosis_code.
+CLM0003347,R1,Missing required field,High,PRV014,1618.17,Missing required field: service_date.
+CLM0003416,R1,Missing required field,High,PRV021,3086.8,Missing required field: service_date.
+CLM0003459,R1,Missing required field,High,PRV014,1131.52,Missing required field: service_date.
+CLM0003443,R1,Missing required field,High,PRV017,2255.13,Missing required field: member_id.
+CLM0003479,R1,Missing required field,High,PRV017,727.57,Missing required field: diagnosis_code.
+CLM0003524,R1,Missing required field,High,PRV010,24060.4,Missing required field: member_id.
+CLM0003499,R1,Missing required field,High,PRV022,1196.91,Missing required field: member_id.
+CLM0003570,R1,Missing required field,High,PRV004,12976.97,Missing required field: member_id.
+CLM0003616,R1,Missing required field,High,PRV002,905.94,Missing required field: member_id.
+CLM0003621,R1,Missing required field,High,PRV040,153143.96,Missing required field: service_date.
+CLM0003641,R1,Missing required field,High,PRV038,888.45,Missing required field: diagnosis_code.
+CLM0003684,R1,Missing required field,High,PRV011,1251.19,Missing required field: service_date.
+CLM0003762,R1,Missing required field,High,PRV023,2378.95,Missing required field: service_date.
+CLM0003783,R1,Missing required field,High,PRV014,1307.99,Missing required field: member_id.
+CLM0003832,R1,Missing required field,High,PRV025,108044.6,Missing required field: member_id.
+CLM0005685,R1,Missing required field,High,PRV020,1716.72,Missing required field: diagnosis_code.
+CLM0003954,R1,Missing required field,High,PRV021,646.79,Missing required field: member_id.
+CLM0003961,R1,Missing required field,High,PRV038,652.06,Missing required field: service_date.
+CLM0003971,R1,Missing required field,High,PRV019,67864.97,Missing required field: service_date.
+CLM0003958,R1,Missing required field,High,PRV020,1716.72,Missing required field: diagnosis_code.
+CLM0004011,R1,Missing required field,High,PRV005,1155.63,Missing required field: service_date.
+CLM0004085,R1,Missing required field,High,PRV018,13238.58,Missing required field: diagnosis_code.
+CLM0004059,R1,Missing required field,High,PRV030,66466.07,Missing required field: service_date.
+CLM0004139,R1,Missing required field,High,PRV003,2220.5,Missing required field: diagnosis_code.
+CLM0004138,R1,Missing required field,High,PRV016,40837.65,Missing required field: service_date.
+CLM0004241,R1,Missing required field,High,PRV038,849.39,Missing required field: diagnosis_code.
+CLM0004245,R1,Missing required field,High,PRV024,1866.39,Missing required field: service_date.
+CLM0004246,R1,Missing required field,High,PRV024,2442.28,Missing required field: member_id.
+CLM0004285,R1,Missing required field,High,PRV021,1098.92,Missing required field: diagnosis_code.
+CLM0004289,R1,Missing required field,High,PRV039,2873.18,Missing required field: service_date.
+CLM0004321,R1,Missing required field,High,PRV027,3721.6,Missing required field: member_id.
+CLM0004319,R1,Missing required field,High,PRV014,445.18,Missing required field: diagnosis_code.
+CLM0004318,R1,Missing required field,High,PRV035,3772.03,Missing required field: diagnosis_code.
+CLM0004298,R1,Missing required field,High,PRV033,1101.21,Missing required field: member_id.
+CLM0004309,R1,Missing required field,High,PRV004,1188.1,Missing required field: diagnosis_code.
+CLM0004311,R1,Missing required field,High,PRV039,109124.51,Missing required field: member_id.
+CLM0004362,R1,Missing required field,High,PRV016,2123.82,Missing required field: diagnosis_code.
+CLM0004414,R1,Missing required field,High,PRV028,91149.16,Missing required field: member_id.
+CLM0004478,R1,Missing required field,High,PRV006,55278.52,Missing required field: service_date.
+CLM0004483,R1,Missing required field,High,PRV005,43853.97,Missing required field: diagnosis_code.
+CLM0004571,R1,Missing required field,High,PRV030,37163.29,Missing required field: service_date.
+CLM0005781,R1,Missing required field,High,PRV032,48560.99,Missing required field: member_id.
+CLM0004643,R1,Missing required field,High,PRV034,2724.28,Missing required field: member_id.
+CLM0004613,R1,Missing required field,High,PRV031,2107.95,Missing required field: member_id.
+CLM0004619,R1,Missing required field,High,PRV006,3687.02,Missing required field: service_date.
+CLM0004625,R1,Missing required field,High,PRV019,1348.59,Missing required field: service_date.
+CLM0004654,R1,Missing required field,High,PRV032,48560.99,Missing required field: member_id.
+CLM0004670,R1,Missing required field,High,PRV017,1229.28,Missing required field: diagnosis_code.
+CLM0004686,R1,Missing required field,High,PRV016,1771.37,Missing required field: member_id.
+CLM0005721,R1,Missing required field,High,PRV038,1064.74,Missing required field: service_date.
+CLM0004749,R1,Missing required field,High,PRV038,1064.74,Missing required field: service_date.
+CLM0004760,R1,Missing required field,High,PRV014,737.78,Missing required field: member_id.
+CLM0004730,R1,Missing required field,High,PRV040,530.69,Missing required field: member_id.
+CLM0004776,R1,Missing required field,High,PRV019,3773.34,Missing required field: member_id.
+CLM0004834,R1,Missing required field,High,PRV013,3253.5,Missing required field: service_date.
+CLM0004800,R1,Missing required field,High,PRV026,1102.85,Missing required field: member_id.
+CLM0004785,R1,Missing required field,High,PRV018,3762.54,Missing required field: service_date.
+CLM0004780,R1,Missing required field,High,PRV036,2461.94,Missing required field: member_id.
+CLM0004884,R1,Missing required field,High,PRV017,11318.16,Missing required field: service_date.
+CLM0005000,R1,Missing required field,High,PRV003,1048.42,Missing required field: member_id.
+CLM0005001,R1,Missing required field,High,PRV017,245083.6,Missing required field: member_id.
+CLM0004969,R1,Missing required field,High,PRV034,1766.76,Missing required field: diagnosis_code.
+CLM0004942,R1,Missing required field,High,PRV033,2462.14,Missing required field: diagnosis_code.
+CLM0004962,R1,Missing required field,High,PRV017,95375.99,Missing required field: diagnosis_code.
+CLM0005104,R1,Missing required field,High,PRV005,618.38,Missing required field: diagnosis_code.
+CLM0005066,R1,Missing required field,High,PRV036,624.95,Missing required field: diagnosis_code.
+CLM0005031,R1,Missing required field,High,PRV019,876.46,Missing required field: service_date.
+CLM0005059,R1,Missing required field,High,PRV026,1640.9,Missing required field: service_date.
+CLM0005235,R1,Missing required field,High,PRV022,22558.41,Missing required field: member_id.
+CLM0005292,R1,Missing required field,High,PRV013,662.14,Missing required field: member_id.
+CLM0005271,R1,Missing required field,High,PRV032,1290.02,Missing required field: service_date.
+CLM0005323,R1,Missing required field,High,PRV009,695.16,Missing required field: diagnosis_code.
+CLM0005429,R1,Missing required field,High,PRV033,2309.78,Missing required field: diagnosis_code.
+CLM0005426,R1,Missing required field,High,PRV034,1198.87,Missing required field: service_date.
+CLM0005518,R1,Missing required field,High,PRV031,1102.73,Missing required field: member_id.
+CLM0005520,R1,Missing required field,High,PRV027,65444.01,Missing required field: member_id.
+CLM0005621,R1,Missing required field,High,PRV003,810.11,Missing required field: member_id.
+CLM0000059,R2,Invalid procedure code,Medium,PRV023,3336.76,Procedure code is not a valid five-digit code in the reference list.
+CLM0000036,R2,Invalid procedure code,Medium,PRV032,3595.78,Procedure code is not a valid five-digit code in the reference list.
+CLM0000303,R2,Invalid procedure code,Medium,PRV030,1751.13,Procedure code is not a valid five-digit code in the reference list.
+CLM0000618,R2,Invalid procedure code,Medium,PRV018,14850.78,Procedure code is not a valid five-digit code in the reference list.
+CLM0000608,R2,Invalid procedure code,Medium,PRV004,1017.52,Procedure code is not a valid five-digit code in the reference list.
+CLM0000597,R2,Invalid procedure code,Medium,PRV037,777.93,Procedure code is not a valid five-digit code in the reference list.
+CLM0000725,R2,Invalid procedure code,Medium,PRV012,2098.01,Procedure code is not a valid five-digit code in the reference list.
+CLM0000667,R2,Invalid procedure code,Medium,PRV031,1213.84,Procedure code is not a valid five-digit code in the reference list.
+CLM0000783,R2,Invalid procedure code,Medium,PRV039,889.73,Procedure code is not a valid five-digit code in the reference list.
+CLM0000762,R2,Invalid procedure code,Medium,PRV020,52402.29,Procedure code is not a valid five-digit code in the reference list.
+CLM0000942,R2,Invalid procedure code,Medium,PRV040,881.75,Procedure code is not a valid five-digit code in the reference list.
+CLM0001693,R2,Invalid procedure code,Medium,PRV008,954.93,Procedure code is not a valid five-digit code in the reference list.
+CLM0001794,R2,Invalid procedure code,Medium,PRV004,2928.79,Procedure code is not a valid five-digit code in the reference list.
+CLM0001959,R2,Invalid procedure code,Medium,PRV037,223013.13,Procedure code is not a valid five-digit code in the reference list.
+CLM0002094,R2,Invalid procedure code,Medium,PRV032,1302.45,Procedure code is not a valid five-digit code in the reference list.
+CLM0002267,R2,Invalid procedure code,Medium,PRV033,7658.72,Procedure code is not a valid five-digit code in the reference list.
+CLM0002228,R2,Invalid procedure code,Medium,PRV022,1315.2,Procedure code is not a valid five-digit code in the reference list.
+CLM0002544,R2,Invalid procedure code,Medium,PRV002,1156.07,Procedure code is not a valid five-digit code in the reference list.
+CLM0002499,R2,Invalid procedure code,Medium,PRV014,2021.53,Procedure code is not a valid five-digit code in the reference list.
+CLM0002623,R2,Invalid procedure code,Medium,PRV027,828.72,Procedure code is not a valid five-digit code in the reference list.
+CLM0003064,R2,Invalid procedure code,Medium,PRV040,1031.62,Procedure code is not a valid five-digit code in the reference list.
+CLM0003533,R2,Invalid procedure code,Medium,PRV015,2796.35,Procedure code is not a valid five-digit code in the reference list.
+CLM0003799,R2,Invalid procedure code,Medium,PRV020,996.16,Procedure code is not a valid five-digit code in the reference list.
+CLM0003977,R2,Invalid procedure code,Medium,PRV010,36334.76,Procedure code is not a valid five-digit code in the reference list.
+CLM0004017,R2,Invalid procedure code,Medium,PRV023,2248.95,Procedure code is not a valid five-digit code in the reference list.
+CLM0004169,R2,Invalid procedure code,Medium,PRV002,58968.39,Procedure code is not a valid five-digit code in the reference list.
+CLM0004187,R2,Invalid procedure code,Medium,PRV030,1229.08,Procedure code is not a valid five-digit code in the reference list.
+CLM0004779,R2,Invalid procedure code,Medium,PRV038,99972.32,Procedure code is not a valid five-digit code in the reference list.
+CLM0004909,R2,Invalid procedure code,Medium,PRV040,579.81,Procedure code is not a valid five-digit code in the reference list.
+CLM0005193,R2,Invalid procedure code,Medium,PRV029,1717.86,Procedure code is not a valid five-digit code in the reference list.
+CLM0005145,R2,Invalid procedure code,Medium,PRV029,8531.05,Procedure code is not a valid five-digit code in the reference list.
+CLM0005407,R2,Invalid procedure code,Medium,PRV030,214805.38,Procedure code is not a valid five-digit code in the reference list.
+CLM0005403,R2,Invalid procedure code,Medium,PRV017,1309.55,Procedure code is not a valid five-digit code in the reference list.
+CLM0000035,R3,Invalid diagnosis code,Medium,PRV003,808.81,Diagnosis code does not match the expected ICD-10 style.
+CLM0000168,R3,Invalid diagnosis code,Medium,PRV002,1360.0,Diagnosis code does not match the expected ICD-10 style.
+CLM0000136,R3,Invalid diagnosis code,Medium,PRV026,760.53,Diagnosis code does not match the expected ICD-10 style.
+CLM0000636,R3,Invalid diagnosis code,Medium,PRV023,8347.17,Diagnosis code does not match the expected ICD-10 style.
+CLM0000622,R3,Invalid diagnosis code,Medium,PRV015,2144.64,Diagnosis code does not match the expected ICD-10 style.
+CLM0000961,R3,Invalid diagnosis code,Medium,PRV016,3729.88,Diagnosis code does not match the expected ICD-10 style.
+CLM0001016,R3,Invalid diagnosis code,Medium,PRV034,2527.9,Diagnosis code does not match the expected ICD-10 style.
+CLM0001547,R3,Invalid diagnosis code,Medium,PRV006,46488.73,Diagnosis code does not match the expected ICD-10 style.
+CLM0002088,R3,Invalid diagnosis code,Medium,PRV021,534.46,Diagnosis code does not match the expected ICD-10 style.
+CLM0002165,R3,Invalid diagnosis code,Medium,PRV038,38116.69,Diagnosis code does not match the expected ICD-10 style.
+CLM0002351,R3,Invalid diagnosis code,Medium,PRV002,1361.36,Diagnosis code does not match the expected ICD-10 style.
+CLM0002349,R3,Invalid diagnosis code,Medium,PRV001,3512.88,Diagnosis code does not match the expected ICD-10 style.
+CLM0002310,R3,Invalid diagnosis code,Medium,PRV033,12847.67,Diagnosis code does not match the expected ICD-10 style.
+CLM0002471,R3,Invalid diagnosis code,Medium,PRV012,2426.81,Diagnosis code does not match the expected ICD-10 style.
+CLM0002702,R3,Invalid diagnosis code,Medium,PRV013,1758.47,Diagnosis code does not match the expected ICD-10 style.
+CLM0003124,R3,Invalid diagnosis code,Medium,PRV014,18626.47,Diagnosis code does not match the expected ICD-10 style.
+CLM0003080,R3,Invalid diagnosis code,Medium,PRV032,1084.11,Diagnosis code does not match the expected ICD-10 style.
+CLM0003227,R3,Invalid diagnosis code,Medium,PRV011,588.82,Diagnosis code does not match the expected ICD-10 style.
+CLM0003348,R3,Invalid diagnosis code,Medium,PRV032,2386.48,Diagnosis code does not match the expected ICD-10 style.
+CLM0003387,R3,Invalid diagnosis code,Medium,PRV001,546.7,Diagnosis code does not match the expected ICD-10 style.
+CLM0003516,R3,Invalid diagnosis code,Medium,PRV038,2782.82,Diagnosis code does not match the expected ICD-10 style.
+CLM0003449,R3,Invalid diagnosis code,Medium,PRV004,1962.5,Diagnosis code does not match the expected ICD-10 style.
+CLM0003572,R3,Invalid diagnosis code,Medium,PRV021,51135.45,Diagnosis code does not match the expected ICD-10 style.
+CLM0003589,R3,Invalid diagnosis code,Medium,PRV009,1152.63,Diagnosis code does not match the expected ICD-10 style.
+CLM0003695,R3,Invalid diagnosis code,Medium,PRV001,62670.42,Diagnosis code does not match the expected ICD-10 style.
+CLM0003830,R3,Invalid diagnosis code,Medium,PRV020,904.79,Diagnosis code does not match the expected ICD-10 style.
+CLM0004081,R3,Invalid diagnosis code,Medium,PRV037,166932.96,Diagnosis code does not match the expected ICD-10 style.
+CLM0004338,R3,Invalid diagnosis code,Medium,PRV017,3646.47,Diagnosis code does not match the expected ICD-10 style.
+CLM0004508,R3,Invalid diagnosis code,Medium,PRV019,13053.76,Diagnosis code does not match the expected ICD-10 style.
+CLM0004639,R3,Invalid diagnosis code,Medium,PRV003,995.31,Diagnosis code does not match the expected ICD-10 style.
+CLM0004807,R3,Invalid diagnosis code,Medium,PRV021,951.4,Diagnosis code does not match the expected ICD-10 style.
+CLM0004936,R3,Invalid diagnosis code,Medium,PRV007,1314.29,Diagnosis code does not match the expected ICD-10 style.
+CLM0005280,R3,Invalid diagnosis code,Medium,PRV036,770.59,Diagnosis code does not match the expected ICD-10 style.
+CLM0005428,R3,Invalid diagnosis code,Medium,PRV024,2514.41,Diagnosis code does not match the expected ICD-10 style.
+CLM0005493,R3,Invalid diagnosis code,Medium,PRV001,621.5,Diagnosis code does not match the expected ICD-10 style.
+CLM0005532,R3,Invalid diagnosis code,Medium,PRV035,2031.97,Diagnosis code does not match the expected ICD-10 style.
+CLM0005629,R3,Invalid diagnosis code,Medium,PRV040,2046.83,Diagnosis code does not match the expected ICD-10 style.
+CLM0000011,R4,Authorization missing,High,PRV008,52898.68,"This procedure requires an authorization, but none was provided."
+CLM0000163,R4,Authorization missing,High,PRV006,177519.89,"This procedure requires an authorization, but none was provided."
+CLM0000167,R4,Authorization missing,High,PRV024,61133.18,"This procedure requires an authorization, but none was provided."
+CLM0000107,R4,Authorization missing,High,PRV036,146555.98,"This procedure requires an authorization, but none was provided."
+CLM0000095,R4,Authorization missing,High,PRV015,41137.04,"This procedure requires an authorization, but none was provided."
+CLM0000246,R4,Authorization missing,High,PRV021,129213.95,"This procedure requires an authorization, but none was provided."
+CLM0000213,R4,Authorization missing,High,PRV012,66787.16,"This procedure requires an authorization, but none was provided."
+CLM0000438,R4,Authorization missing,High,PRV014,70623.33,"This procedure requires an authorization, but none was provided."
+CLM0000390,R4,Authorization missing,High,PRV035,10925.06,"This procedure requires an authorization, but none was provided."
+CLM0000412,R4,Authorization missing,High,PRV015,28860.95,"This procedure requires an authorization, but none was provided."
+CLM0000529,R4,Authorization missing,High,PRV038,16553.45,"This procedure requires an authorization, but none was provided."
+CLM0000694,R4,Authorization missing,High,PRV038,12664.64,"This procedure requires an authorization, but none was provided."
+CLM0000932,R4,Authorization missing,High,PRV028,32959.93,"This procedure requires an authorization, but none was provided."
+CLM0000990,R4,Authorization missing,High,PRV015,15926.1,"This procedure requires an authorization, but none was provided."
+CLM0001116,R4,Authorization missing,High,PRV036,13793.51,"This procedure requires an authorization, but none was provided."
+CLM0001138,R4,Authorization missing,High,PRV002,208130.48,"This procedure requires an authorization, but none was provided."
+CLM0005743,R4,Authorization missing,High,PRV019,17750.93,"This procedure requires an authorization, but none was provided."
+CLM0001241,R4,Authorization missing,High,PRV019,17750.93,"This procedure requires an authorization, but none was provided."
+CLM0001399,R4,Authorization missing,High,PRV012,70668.62,"This procedure requires an authorization, but none was provided."
+CLM0001377,R4,Authorization missing,High,PRV029,68174.36,"This procedure requires an authorization, but none was provided."
+CLM0001475,R4,Authorization missing,High,PRV024,19343.9,"This procedure requires an authorization, but none was provided."
+CLM0001780,R4,Authorization missing,High,PRV029,17262.42,"This procedure requires an authorization, but none was provided."
+CLM0001755,R4,Authorization missing,High,PRV011,63206.05,"This procedure requires an authorization, but none was provided."
+CLM0001904,R4,Authorization missing,High,PRV017,90124.13,"This procedure requires an authorization, but none was provided."
+CLM0001900,R4,Authorization missing,High,PRV036,89783.09,"This procedure requires an authorization, but none was provided."
+CLM0001865,R4,Authorization missing,High,PRV028,9354.77,"This procedure requires an authorization, but none was provided."
+CLM0001889,R4,Authorization missing,High,PRV020,111497.09,"This procedure requires an authorization, but none was provided."
+CLM0001984,R4,Authorization missing,High,PRV034,66854.84,"This procedure requires an authorization, but none was provided."
+CLM0002090,R4,Authorization missing,High,PRV011,9813.23,"This procedure requires an authorization, but none was provided."
+CLM0002082,R4,Authorization missing,High,PRV024,14337.44,"This procedure requires an authorization, but none was provided."
+CLM0002153,R4,Authorization missing,High,PRV007,61350.91,"This procedure requires an authorization, but none was provided."
+CLM0002154,R4,Authorization missing,High,PRV012,72711.24,"This procedure requires an authorization, but none was provided."
+CLM0002145,R4,Authorization missing,High,PRV019,27208.48,"This procedure requires an authorization, but none was provided."
+CLM0002238,R4,Authorization missing,High,PRV028,14525.1,"This procedure requires an authorization, but none was provided."
+CLM0002206,R4,Authorization missing,High,PRV016,219896.89,"This procedure requires an authorization, but none was provided."
+CLM0002295,R4,Authorization missing,High,PRV037,45965.92,"This procedure requires an authorization, but none was provided."
+CLM0002282,R4,Authorization missing,High,PRV026,122311.98,"This procedure requires an authorization, but none was provided."
+CLM0002322,R4,Authorization missing,High,PRV014,10077.94,"This procedure requires an authorization, but none was provided."
+CLM0002418,R4,Authorization missing,High,PRV028,58820.91,"This procedure requires an authorization, but none was provided."
+CLM0002539,R4,Authorization missing,High,PRV017,16758.07,"This procedure requires an authorization, but none was provided."
+CLM0002476,R4,Authorization missing,High,PRV001,98426.63,"This procedure requires an authorization, but none was provided."
+CLM0002592,R4,Authorization missing,High,PRV022,63471.23,"This procedure requires an authorization, but none was provided."
+CLM0005689,R4,Authorization missing,High,PRV013,39424.66,"This procedure requires an authorization, but none was provided."
+CLM0002653,R4,Authorization missing,High,PRV013,39424.66,"This procedure requires an authorization, but none was provided."
+CLM0002716,R4,Authorization missing,High,PRV032,94063.27,"This procedure requires an authorization, but none was provided."
+CLM0002689,R4,Authorization missing,High,PRV012,7861.79,"This procedure requires an authorization, but none was provided."
+CLM0002698,R4,Authorization missing,High,PRV038,218448.21,"This procedure requires an authorization, but none was provided."
+CLM0002738,R4,Authorization missing,High,PRV017,27783.3,"This procedure requires an authorization, but none was provided."
+CLM0002783,R4,Authorization missing,High,PRV009,118718.8,"This procedure requires an authorization, but none was provided."
+CLM0002860,R4,Authorization missing,High,PRV002,240990.29,"This procedure requires an authorization, but none was provided."
+CLM0002826,R4,Authorization missing,High,PRV006,97791.65,"This procedure requires an authorization, but none was provided."
+CLM0002893,R4,Authorization missing,High,PRV028,79508.83,"This procedure requires an authorization, but none was provided."
+CLM0003003,R4,Authorization missing,High,PRV003,17650.34,"This procedure requires an authorization, but none was provided."
+CLM0002948,R4,Authorization missing,High,PRV011,140337.72,"This procedure requires an authorization, but none was provided."
+CLM0002911,R4,Authorization missing,High,PRV022,10596.02,"This procedure requires an authorization, but none was provided."
+CLM0002916,R4,Authorization missing,High,PRV021,59230.66,"This procedure requires an authorization, but none was provided."
+CLM0002954,R4,Authorization missing,High,PRV026,47650.32,"This procedure requires an authorization, but none was provided."
+CLM0002981,R4,Authorization missing,High,PRV005,18458.39,"This procedure requires an authorization, but none was provided."
+CLM0003047,R4,Authorization missing,High,PRV007,96024.31,"This procedure requires an authorization, but none was provided."
+CLM0003165,R4,Authorization missing,High,PRV012,53249.01,"This procedure requires an authorization, but none was provided."
+CLM0003163,R4,Authorization missing,High,PRV038,56414.6,"This procedure requires an authorization, but none was provided."
+CLM0003128,R4,Authorization missing,High,PRV001,16162.53,"This procedure requires an authorization, but none was provided."
+CLM0003282,R4,Authorization missing,High,PRV015,21083.69,"This procedure requires an authorization, but none was provided."
+CLM0003286,R4,Authorization missing,High,PRV039,69143.09,"This procedure requires an authorization, but none was provided."
+CLM0003338,R4,Authorization missing,High,PRV020,37787.62,"This procedure requires an authorization, but none was provided."
+CLM0003404,R4,Authorization missing,High,PRV003,13930.28,"This procedure requires an authorization, but none was provided."
+CLM0003471,R4,Authorization missing,High,PRV031,98008.03,"This procedure requires an authorization, but none was provided."
+CLM0003514,R4,Authorization missing,High,PRV015,65003.15,"This procedure requires an authorization, but none was provided."
+CLM0003568,R4,Authorization missing,High,PRV032,232451.99,"This procedure requires an authorization, but none was provided."
+CLM0003704,R4,Authorization missing,High,PRV006,16382.16,"This procedure requires an authorization, but none was provided."
+CLM0003906,R4,Authorization missing,High,PRV001,100646.59,"This procedure requires an authorization, but none was provided."
+CLM0003897,R4,Authorization missing,High,PRV038,117221.33,"This procedure requires an authorization, but none was provided."
+CLM0003915,R4,Authorization missing,High,PRV002,206022.56,"This procedure requires an authorization, but none was provided."
+CLM0003916,R4,Authorization missing,High,PRV023,30975.27,"This procedure requires an authorization, but none was provided."
+CLM0004037,R4,Authorization missing,High,PRV010,15310.14,"This procedure requires an authorization, but none was provided."
+CLM0004065,R4,Authorization missing,High,PRV024,18044.72,"This procedure requires an authorization, but none was provided."
+CLM0004268,R4,Authorization missing,High,PRV033,591815.15,"This procedure requires an authorization, but none was provided."
+CLM0004267,R4,Authorization missing,High,PRV036,195049.87,"This procedure requires an authorization, but none was provided."
+CLM0004427,R4,Authorization missing,High,PRV006,63927.33,"This procedure requires an authorization, but none was provided."
+CLM0004658,R4,Authorization missing,High,PRV009,129049.77,"This procedure requires an authorization, but none was provided."
+CLM0004738,R4,Authorization missing,High,PRV004,13919.62,"This procedure requires an authorization, but none was provided."
+CLM0004819,R4,Authorization missing,High,PRV028,228850.47,"This procedure requires an authorization, but none was provided."
+CLM0004931,R4,Authorization missing,High,PRV032,85314.86,"This procedure requires an authorization, but none was provided."
+CLM0005017,R4,Authorization missing,High,PRV012,60352.92,"This procedure requires an authorization, but none was provided."
+CLM0005098,R4,Authorization missing,High,PRV010,36666.99,"This procedure requires an authorization, but none was provided."
+CLM0005069,R4,Authorization missing,High,PRV034,97646.14,"This procedure requires an authorization, but none was provided."
+CLM0005154,R4,Authorization missing,High,PRV040,82382.46,"This procedure requires an authorization, but none was provided."
+CLM0005298,R4,Authorization missing,High,PRV012,11279.8,"This procedure requires an authorization, but none was provided."
+CLM0005455,R4,Authorization missing,High,PRV027,61304.08,"This procedure requires an authorization, but none was provided."
+CLM0005498,R4,Authorization missing,High,PRV012,12827.18,"This procedure requires an authorization, but none was provided."
+CLM0005538,R4,Authorization missing,High,PRV003,21057.97,"This procedure requires an authorization, but none was provided."
+CLM0000293,R6,Authorization not approved,High,PRV024,94366.59,The linked authorization is denied or still pending.
+CLM0000351,R6,Authorization not approved,High,PRV007,810.9,The linked authorization is denied or still pending.
+CLM0000449,R6,Authorization not approved,High,PRV027,1162.79,The linked authorization is denied or still pending.
+CLM0000512,R6,Authorization not approved,High,PRV022,135372.34,The linked authorization is denied or still pending.
+CLM0000784,R6,Authorization not approved,High,PRV035,23544.62,The linked authorization is denied or still pending.
+CLM0000792,R6,Authorization not approved,High,PRV015,564.69,The linked authorization is denied or still pending.
+CLM0000929,R6,Authorization not approved,High,PRV007,10554.25,The linked authorization is denied or still pending.
+CLM0000908,R6,Authorization not approved,High,PRV002,1693.36,The linked authorization is denied or still pending.
+CLM0000916,R6,Authorization not approved,High,PRV011,12000.77,The linked authorization is denied or still pending.
+CLM0001046,R6,Authorization not approved,High,PRV018,1764.19,The linked authorization is denied or still pending.
+CLM0001070,R6,Authorization not approved,High,PRV016,19079.34,The linked authorization is denied or still pending.
+CLM0001090,R6,Authorization not approved,High,PRV020,1769.87,The linked authorization is denied or still pending.
+CLM0001216,R6,Authorization not approved,High,PRV010,978.56,The linked authorization is denied or still pending.
+CLM0001299,R6,Authorization not approved,High,PRV007,13039.17,The linked authorization is denied or still pending.
+CLM0001242,R6,Authorization not approved,High,PRV026,1463.69,The linked authorization is denied or still pending.
+CLM0001243,R6,Authorization not approved,High,PRV010,2660.87,The linked authorization is denied or still pending.
+CLM0001259,R6,Authorization not approved,High,PRV031,400.76,The linked authorization is denied or still pending.
+CLM0001788,R6,Authorization not approved,High,PRV022,2982.91,The linked authorization is denied or still pending.
+CLM0001851,R6,Authorization not approved,High,PRV022,952.03,The linked authorization is denied or still pending.
+CLM0001884,R6,Authorization not approved,High,PRV037,1928.46,The linked authorization is denied or still pending.
+CLM0002031,R6,Authorization not approved,High,PRV018,13109.79,The linked authorization is denied or still pending.
+CLM0002020,R6,Authorization not approved,High,PRV009,854.34,The linked authorization is denied or still pending.
+CLM0002107,R6,Authorization not approved,High,PRV034,865.7,The linked authorization is denied or still pending.
+CLM0002158,R6,Authorization not approved,High,PRV028,15065.59,The linked authorization is denied or still pending.
+CLM0002241,R6,Authorization not approved,High,PRV033,1119.22,The linked authorization is denied or still pending.
+CLM0002356,R6,Authorization not approved,High,PRV007,115805.76,The linked authorization is denied or still pending.
+CLM0002734,R6,Authorization not approved,High,PRV027,16864.26,The linked authorization is denied or still pending.
+CLM0002936,R6,Authorization not approved,High,PRV012,19688.96,The linked authorization is denied or still pending.
+CLM0003217,R6,Authorization not approved,High,PRV010,991.21,The linked authorization is denied or still pending.
+CLM0003266,R6,Authorization not approved,High,PRV032,52710.89,The linked authorization is denied or still pending.
+CLM0003304,R6,Authorization not approved,High,PRV033,3251.2,The linked authorization is denied or still pending.
+CLM0003272,R6,Authorization not approved,High,PRV011,98161.27,The linked authorization is denied or still pending.
+CLM0003330,R6,Authorization not approved,High,PRV010,16660.42,The linked authorization is denied or still pending.
+CLM0003402,R6,Authorization not approved,High,PRV040,12247.54,The linked authorization is denied or still pending.
+CLM0003455,R6,Authorization not approved,High,PRV033,635.32,The linked authorization is denied or still pending.
+CLM0003607,R6,Authorization not approved,High,PRV020,2070.59,The linked authorization is denied or still pending.
+CLM0003716,R6,Authorization not approved,High,PRV002,1127.62,The linked authorization is denied or still pending.
+CLM0003689,R6,Authorization not approved,High,PRV026,1162.23,The linked authorization is denied or still pending.
+CLM0003828,R6,Authorization not approved,High,PRV013,1164.57,The linked authorization is denied or still pending.
+CLM0003801,R6,Authorization not approved,High,PRV036,11117.3,The linked authorization is denied or still pending.
+CLM0003843,R6,Authorization not approved,High,PRV016,1816.22,The linked authorization is denied or still pending.
+CLM0003903,R6,Authorization not approved,High,PRV021,492.76,The linked authorization is denied or still pending.
+CLM0004092,R6,Authorization not approved,High,PRV013,2380.48,The linked authorization is denied or still pending.
+CLM0004247,R6,Authorization not approved,High,PRV005,1880.07,The linked authorization is denied or still pending.
+CLM0004405,R6,Authorization not approved,High,PRV001,1701.06,The linked authorization is denied or still pending.
+CLM0004523,R6,Authorization not approved,High,PRV007,9046.8,The linked authorization is denied or still pending.
+CLM0005093,R6,Authorization not approved,High,PRV020,621.44,The linked authorization is denied or still pending.
+CLM0005146,R6,Authorization not approved,High,PRV010,2428.14,The linked authorization is denied or still pending.
+CLM0005735,R6,Authorization not approved,High,PRV036,2666.33,The linked authorization is denied or still pending.
+CLM0005463,R6,Authorization not approved,High,PRV036,2666.33,The linked authorization is denied or still pending.
+CLM0005578,R6,Authorization not approved,High,PRV003,355.6,The linked authorization is denied or still pending.
+CLM0000068,R7,Date outside authorization window,High,PRV023,16742.45,Service date is before or after the authorization's approved window.
+CLM0000062,R7,Date outside authorization window,High,PRV028,83626.92,Service date is before or after the authorization's approved window.
+CLM0000080,R7,Date outside authorization window,High,PRV016,10621.23,Service date is before or after the authorization's approved window.
+CLM0000293,R7,Date outside authorization window,High,PRV024,94366.59,Service date is before or after the authorization's approved window.
+CLM0000239,R7,Date outside authorization window,High,PRV012,112080.69,Service date is before or after the authorization's approved window.
+CLM0000228,R7,Date outside authorization window,High,PRV008,14818.72,Service date is before or after the authorization's approved window.
+CLM0000351,R7,Date outside authorization window,High,PRV007,810.9,Service date is before or after the authorization's approved window.
+CLM0000449,R7,Date outside authorization window,High,PRV027,1162.79,Service date is before or after the authorization's approved window.
+CLM0000402,R7,Date outside authorization window,High,PRV016,24547.51,Service date is before or after the authorization's approved window.
+CLM0000564,R7,Date outside authorization window,High,PRV021,65288.72,Service date is before or after the authorization's approved window.
+CLM0000551,R7,Date outside authorization window,High,PRV018,74737.23,Service date is before or after the authorization's approved window.
+CLM0000471,R7,Date outside authorization window,High,PRV040,13192.51,Service date is before or after the authorization's approved window.
+CLM0000675,R7,Date outside authorization window,High,PRV018,41257.86,Service date is before or after the authorization's approved window.
+CLM0000792,R7,Date outside authorization window,High,PRV015,564.69,Service date is before or after the authorization's approved window.
+CLM0000815,R7,Date outside authorization window,High,PRV017,6155.61,Service date is before or after the authorization's approved window.
+CLM0000934,R7,Date outside authorization window,High,PRV037,14620.41,Service date is before or after the authorization's approved window.
+CLM0000960,R7,Date outside authorization window,High,PRV030,15935.24,Service date is before or after the authorization's approved window.
+CLM0000929,R7,Date outside authorization window,High,PRV007,10554.25,Service date is before or after the authorization's approved window.
+CLM0000925,R7,Date outside authorization window,High,PRV003,8867.15,Service date is before or after the authorization's approved window.
+CLM0000887,R7,Date outside authorization window,High,PRV012,20462.79,Service date is before or after the authorization's approved window.
+CLM0000878,R7,Date outside authorization window,High,PRV036,11399.8,Service date is before or after the authorization's approved window.
+CLM0000908,R7,Date outside authorization window,High,PRV002,1693.36,Service date is before or after the authorization's approved window.
+CLM0001014,R7,Date outside authorization window,High,PRV016,60730.77,Service date is before or after the authorization's approved window.
+CLM0001131,R7,Date outside authorization window,High,PRV001,10145.38,Service date is before or after the authorization's approved window.
+CLM0001101,R7,Date outside authorization window,High,PRV029,214850.99,Service date is before or after the authorization's approved window.
+CLM0001090,R7,Date outside authorization window,High,PRV020,1769.87,Service date is before or after the authorization's approved window.
+CLM0001216,R7,Date outside authorization window,High,PRV010,978.56,Service date is before or after the authorization's approved window.
+CLM0001157,R7,Date outside authorization window,High,PRV017,12994.55,Service date is before or after the authorization's approved window.
+CLM0001150,R7,Date outside authorization window,High,PRV040,110919.07,Service date is before or after the authorization's approved window.
+CLM0001242,R7,Date outside authorization window,High,PRV026,1463.69,Service date is before or after the authorization's approved window.
+CLM0001243,R7,Date outside authorization window,High,PRV010,2660.87,Service date is before or after the authorization's approved window.
+CLM0001259,R7,Date outside authorization window,High,PRV031,400.76,Service date is before or after the authorization's approved window.
+CLM0001401,R7,Date outside authorization window,High,PRV038,51271.33,Service date is before or after the authorization's approved window.
+CLM0001508,R7,Date outside authorization window,High,PRV018,23226.92,Service date is before or after the authorization's approved window.
+CLM0001511,R7,Date outside authorization window,High,PRV016,20509.46,Service date is before or after the authorization's approved window.
+CLM0001445,R7,Date outside authorization window,High,PRV022,31570.31,Service date is before or after the authorization's approved window.
+CLM0001558,R7,Date outside authorization window,High,PRV032,37905.22,Service date is before or after the authorization's approved window.
+CLM0001704,R7,Date outside authorization window,High,PRV006,910726.22,Service date is before or after the authorization's approved window.
+CLM0001752,R7,Date outside authorization window,High,PRV015,9942.85,Service date is before or after the authorization's approved window.
+CLM0001728,R7,Date outside authorization window,High,PRV028,19495.22,Service date is before or after the authorization's approved window.
+CLM0001788,R7,Date outside authorization window,High,PRV022,2982.91,Service date is before or after the authorization's approved window.
+CLM0001765,R7,Date outside authorization window,High,PRV005,51375.52,Service date is before or after the authorization's approved window.
+CLM0001772,R7,Date outside authorization window,High,PRV026,13190.48,Service date is before or after the authorization's approved window.
+CLM0001851,R7,Date outside authorization window,High,PRV022,952.03,Service date is before or after the authorization's approved window.
+CLM0001840,R7,Date outside authorization window,High,PRV015,19708.06,Service date is before or after the authorization's approved window.
+CLM0001884,R7,Date outside authorization window,High,PRV037,1928.46,Service date is before or after the authorization's approved window.
+CLM0001998,R7,Date outside authorization window,High,PRV031,20341.82,Service date is before or after the authorization's approved window.
+CLM0002020,R7,Date outside authorization window,High,PRV009,854.34,Service date is before or after the authorization's approved window.
+CLM0002173,R7,Date outside authorization window,High,PRV023,104553.52,Service date is before or after the authorization's approved window.
+CLM0002258,R7,Date outside authorization window,High,PRV016,199211.49,Service date is before or after the authorization's approved window.
+CLM0002262,R7,Date outside authorization window,High,PRV023,49585.92,Service date is before or after the authorization's approved window.
+CLM0002241,R7,Date outside authorization window,High,PRV033,1119.22,Service date is before or after the authorization's approved window.
+CLM0002293,R7,Date outside authorization window,High,PRV016,9770.55,Service date is before or after the authorization's approved window.
+CLM0002430,R7,Date outside authorization window,High,PRV032,70303.88,Service date is before or after the authorization's approved window.
+CLM0002636,R7,Date outside authorization window,High,PRV022,14692.94,Service date is before or after the authorization's approved window.
+CLM0002734,R7,Date outside authorization window,High,PRV027,16864.26,Service date is before or after the authorization's approved window.
+CLM0002714,R7,Date outside authorization window,High,PRV004,40779.82,Service date is before or after the authorization's approved window.
+CLM0002810,R7,Date outside authorization window,High,PRV028,48488.94,Service date is before or after the authorization's approved window.
+CLM0002752,R7,Date outside authorization window,High,PRV017,68489.23,Service date is before or after the authorization's approved window.
+CLM0002874,R7,Date outside authorization window,High,PRV028,227810.04,Service date is before or after the authorization's approved window.
+CLM0002894,R7,Date outside authorization window,High,PRV007,11299.15,Service date is before or after the authorization's approved window.
+CLM0002936,R7,Date outside authorization window,High,PRV012,19688.96,Service date is before or after the authorization's approved window.
+CLM0002944,R7,Date outside authorization window,High,PRV022,20219.03,Service date is before or after the authorization's approved window.
+CLM0002987,R7,Date outside authorization window,High,PRV040,375299.2,Service date is before or after the authorization's approved window.
+CLM0003041,R7,Date outside authorization window,High,PRV005,65550.03,Service date is before or after the authorization's approved window.
+CLM0003052,R7,Date outside authorization window,High,PRV014,14843.98,Service date is before or after the authorization's approved window.
+CLM0003217,R7,Date outside authorization window,High,PRV010,991.21,Service date is before or after the authorization's approved window.
+CLM0003149,R7,Date outside authorization window,High,PRV031,8605.75,Service date is before or after the authorization's approved window.
+CLM0003134,R7,Date outside authorization window,High,PRV028,83358.94,Service date is before or after the authorization's approved window.
+CLM0003230,R7,Date outside authorization window,High,PRV028,17921.84,Service date is before or after the authorization's approved window.
+CLM0003242,R7,Date outside authorization window,High,PRV032,56649.78,Service date is before or after the authorization's approved window.
+CLM0003304,R7,Date outside authorization window,High,PRV033,3251.2,Service date is before or after the authorization's approved window.
+CLM0003272,R7,Date outside authorization window,High,PRV011,98161.27,Service date is before or after the authorization's approved window.
+CLM0003362,R7,Date outside authorization window,High,PRV022,10860.31,Service date is before or after the authorization's approved window.
+CLM0003330,R7,Date outside authorization window,High,PRV010,16660.42,Service date is before or after the authorization's approved window.
+CLM0003383,R7,Date outside authorization window,High,PRV003,48445.18,Service date is before or after the authorization's approved window.
+CLM0003448,R7,Date outside authorization window,High,PRV034,99413.98,Service date is before or after the authorization's approved window.
+CLM0003455,R7,Date outside authorization window,High,PRV033,635.32,Service date is before or after the authorization's approved window.
+CLM0003562,R7,Date outside authorization window,High,PRV022,61856.95,Service date is before or after the authorization's approved window.
+CLM0003607,R7,Date outside authorization window,High,PRV020,2070.59,Service date is before or after the authorization's approved window.
+CLM0003601,R7,Date outside authorization window,High,PRV031,11997.69,Service date is before or after the authorization's approved window.
+CLM0003734,R7,Date outside authorization window,High,PRV005,19902.12,Service date is before or after the authorization's approved window.
+CLM0003737,R7,Date outside authorization window,High,PRV008,149594.66,Service date is before or after the authorization's approved window.
+CLM0003801,R7,Date outside authorization window,High,PRV036,11117.3,Service date is before or after the authorization's approved window.
+CLM0003820,R7,Date outside authorization window,High,PRV028,24755.69,Service date is before or after the authorization's approved window.
+CLM0003843,R7,Date outside authorization window,High,PRV016,1816.22,Service date is before or after the authorization's approved window.
+CLM0003903,R7,Date outside authorization window,High,PRV021,492.76,Service date is before or after the authorization's approved window.
+CLM0003943,R7,Date outside authorization window,High,PRV011,178173.11,Service date is before or after the authorization's approved window.
+CLM0005707,R7,Date outside authorization window,High,PRV040,14398.55,Service date is before or after the authorization's approved window.
+CLM0004030,R7,Date outside authorization window,High,PRV040,14398.55,Service date is before or after the authorization's approved window.
+CLM0004031,R7,Date outside authorization window,High,PRV038,15580.35,Service date is before or after the authorization's approved window.
+CLM0004042,R7,Date outside authorization window,High,PRV030,90957.51,Service date is before or after the authorization's approved window.
+CLM0004019,R7,Date outside authorization window,High,PRV007,147499.89,Service date is before or after the authorization's approved window.
+CLM0004089,R7,Date outside authorization window,High,PRV033,14898.91,Service date is before or after the authorization's approved window.
+CLM0004092,R7,Date outside authorization window,High,PRV013,2380.48,Service date is before or after the authorization's approved window.
+CLM0004067,R7,Date outside authorization window,High,PRV012,59501.76,Service date is before or after the authorization's approved window.
+CLM0005730,R7,Date outside authorization window,High,PRV025,15764.87,Service date is before or after the authorization's approved window.
+CLM0004183,R7,Date outside authorization window,High,PRV030,68922.33,Service date is before or after the authorization's approved window.
+CLM0004180,R7,Date outside authorization window,High,PRV025,15764.87,Service date is before or after the authorization's approved window.
+CLM0004227,R7,Date outside authorization window,High,PRV023,124528.97,Service date is before or after the authorization's approved window.
+CLM0004219,R7,Date outside authorization window,High,PRV017,116986.22,Service date is before or after the authorization's approved window.
+CLM0004247,R7,Date outside authorization window,High,PRV005,1880.07,Service date is before or after the authorization's approved window.
+CLM0004368,R7,Date outside authorization window,High,PRV012,11472.13,Service date is before or after the authorization's approved window.
+CLM0004436,R7,Date outside authorization window,High,PRV005,54219.35,Service date is before or after the authorization's approved window.
+CLM0004489,R7,Date outside authorization window,High,PRV012,56870.7,Service date is before or after the authorization's approved window.
+CLM0005740,R7,Date outside authorization window,High,PRV018,22798.64,Service date is before or after the authorization's approved window.
+CLM0004533,R7,Date outside authorization window,High,PRV018,22798.64,Service date is before or after the authorization's approved window.
+CLM0004523,R7,Date outside authorization window,High,PRV007,9046.8,Service date is before or after the authorization's approved window.
+CLM0004593,R7,Date outside authorization window,High,PRV029,55437.52,Service date is before or after the authorization's approved window.
+CLM0004772,R7,Date outside authorization window,High,PRV002,73889.13,Service date is before or after the authorization's approved window.
+CLM0004769,R7,Date outside authorization window,High,PRV028,86164.87,Service date is before or after the authorization's approved window.
+CLM0004773,R7,Date outside authorization window,High,PRV035,24015.7,Service date is before or after the authorization's approved window.
+CLM0004793,R7,Date outside authorization window,High,PRV016,104275.55,Service date is before or after the authorization's approved window.
+CLM0004874,R7,Date outside authorization window,High,PRV017,52273.19,Service date is before or after the authorization's approved window.
+CLM0004892,R7,Date outside authorization window,High,PRV009,17599.2,Service date is before or after the authorization's approved window.
+CLM0005042,R7,Date outside authorization window,High,PRV034,107553.1,Service date is before or after the authorization's approved window.
+CLM0005225,R7,Date outside authorization window,High,PRV005,77756.55,Service date is before or after the authorization's approved window.
+CLM0005230,R7,Date outside authorization window,High,PRV022,8888.31,Service date is before or after the authorization's approved window.
+CLM0005312,R7,Date outside authorization window,High,PRV030,242091.17,Service date is before or after the authorization's approved window.
+CLM0005361,R7,Date outside authorization window,High,PRV007,241379.99,Service date is before or after the authorization's approved window.
+CLM0005482,R7,Date outside authorization window,High,PRV006,54933.34,Service date is before or after the authorization's approved window.
+CLM0005434,R7,Date outside authorization window,High,PRV016,113057.11,Service date is before or after the authorization's approved window.
+CLM0005575,R7,Date outside authorization window,High,PRV035,18545.78,Service date is before or after the authorization's approved window.
+CLM0005578,R7,Date outside authorization window,High,PRV003,355.6,Service date is before or after the authorization's approved window.
+CLM0005596,R7,Date outside authorization window,High,PRV022,15562.99,Service date is before or after the authorization's approved window.
+CLM0000042,R8,Procedure mismatch,High,PRV009,190146.01,Claim procedure code does not match the authorization procedure.
+CLM0000173,R8,Procedure mismatch,High,PRV007,229739.8,Claim procedure code does not match the authorization procedure.
+CLM0000293,R8,Procedure mismatch,High,PRV024,94366.59,Claim procedure code does not match the authorization procedure.
+CLM0000351,R8,Procedure mismatch,High,PRV007,810.9,Claim procedure code does not match the authorization procedure.
+CLM0000366,R8,Procedure mismatch,High,PRV032,138325.58,Claim procedure code does not match the authorization procedure.
+CLM0000449,R8,Procedure mismatch,High,PRV027,1162.79,Claim procedure code does not match the authorization procedure.
+CLM0000440,R8,Procedure mismatch,High,PRV028,237862.85,Claim procedure code does not match the authorization procedure.
+CLM0000428,R8,Procedure mismatch,High,PRV016,21289.74,Claim procedure code does not match the authorization procedure.
+CLM0000410,R8,Procedure mismatch,High,PRV040,159801.49,Claim procedure code does not match the authorization procedure.
+CLM0000547,R8,Procedure mismatch,High,PRV032,61124.85,Claim procedure code does not match the authorization procedure.
+CLM0000549,R8,Procedure mismatch,High,PRV020,126934.77,Claim procedure code does not match the authorization procedure.
+CLM0000618,R8,Procedure mismatch,High,PRV018,14850.78,Claim procedure code does not match the authorization procedure.
+CLM0000784,R8,Procedure mismatch,High,PRV035,23544.62,Claim procedure code does not match the authorization procedure.
+CLM0000762,R8,Procedure mismatch,High,PRV020,52402.29,Claim procedure code does not match the authorization procedure.
+CLM0000941,R8,Procedure mismatch,High,PRV027,71887.9,Claim procedure code does not match the authorization procedure.
+CLM0000908,R8,Procedure mismatch,High,PRV002,1693.36,Claim procedure code does not match the authorization procedure.
+CLM0000916,R8,Procedure mismatch,High,PRV011,12000.77,Claim procedure code does not match the authorization procedure.
+CLM0000918,R8,Procedure mismatch,High,PRV016,67703.4,Claim procedure code does not match the authorization procedure.
+CLM0001046,R8,Procedure mismatch,High,PRV018,1764.19,Claim procedure code does not match the authorization procedure.
+CLM0000969,R8,Procedure mismatch,High,PRV004,67112.47,Claim procedure code does not match the authorization procedure.
+CLM0001070,R8,Procedure mismatch,High,PRV016,19079.34,Claim procedure code does not match the authorization procedure.
+CLM0001078,R8,Procedure mismatch,High,PRV030,90920.18,Claim procedure code does not match the authorization procedure.
+CLM0001090,R8,Procedure mismatch,High,PRV020,1769.87,Claim procedure code does not match the authorization procedure.
+CLM0001216,R8,Procedure mismatch,High,PRV010,978.56,Claim procedure code does not match the authorization procedure.
+CLM0001207,R8,Procedure mismatch,High,PRV021,61450.5,Claim procedure code does not match the authorization procedure.
+CLM0001299,R8,Procedure mismatch,High,PRV007,13039.17,Claim procedure code does not match the authorization procedure.
+CLM0001322,R8,Procedure mismatch,High,PRV012,14576.76,Claim procedure code does not match the authorization procedure.
+CLM0001295,R8,Procedure mismatch,High,PRV012,15327.57,Claim procedure code does not match the authorization procedure.
+CLM0001242,R8,Procedure mismatch,High,PRV026,1463.69,Claim procedure code does not match the authorization procedure.
+CLM0001243,R8,Procedure mismatch,High,PRV010,2660.87,Claim procedure code does not match the authorization procedure.
+CLM0001259,R8,Procedure mismatch,High,PRV031,400.76,Claim procedure code does not match the authorization procedure.
+CLM0001292,R8,Procedure mismatch,High,PRV006,13948.69,Claim procedure code does not match the authorization procedure.
+CLM0001267,R8,Procedure mismatch,High,PRV010,20764.68,Claim procedure code does not match the authorization procedure.
+CLM0001413,R8,Procedure mismatch,High,PRV031,143907.45,Claim procedure code does not match the authorization procedure.
+CLM0001421,R8,Procedure mismatch,High,PRV003,11134.97,Claim procedure code does not match the authorization procedure.
+CLM0001531,R8,Procedure mismatch,High,PRV019,24910.09,Claim procedure code does not match the authorization procedure.
+CLM0001568,R8,Procedure mismatch,High,PRV034,68349.37,Claim procedure code does not match the authorization procedure.
+CLM0001686,R8,Procedure mismatch,High,PRV021,15137.86,Claim procedure code does not match the authorization procedure.
+CLM0001815,R8,Procedure mismatch,High,PRV005,120378.63,Claim procedure code does not match the authorization procedure.
+CLM0001744,R8,Procedure mismatch,High,PRV019,10427.4,Claim procedure code does not match the authorization procedure.
+CLM0001898,R8,Procedure mismatch,High,PRV032,50660.59,Claim procedure code does not match the authorization procedure.
+CLM0001851,R8,Procedure mismatch,High,PRV022,952.03,Claim procedure code does not match the authorization procedure.
+CLM0001959,R8,Procedure mismatch,High,PRV037,223013.13,Claim procedure code does not match the authorization procedure.
+CLM0002031,R8,Procedure mismatch,High,PRV018,13109.79,Claim procedure code does not match the authorization procedure.
+CLM0002050,R8,Procedure mismatch,High,PRV009,12515.89,Claim procedure code does not match the authorization procedure.
+CLM0002107,R8,Procedure mismatch,High,PRV034,865.7,Claim procedure code does not match the authorization procedure.
+CLM0002158,R8,Procedure mismatch,High,PRV028,15065.59,Claim procedure code does not match the authorization procedure.
+CLM0002267,R8,Procedure mismatch,High,PRV033,7658.72,Claim procedure code does not match the authorization procedure.
+CLM0002241,R8,Procedure mismatch,High,PRV033,1119.22,Claim procedure code does not match the authorization procedure.
+CLM0002356,R8,Procedure mismatch,High,PRV007,115805.76,Claim procedure code does not match the authorization procedure.
+CLM0002734,R8,Procedure mismatch,High,PRV027,16864.26,Claim procedure code does not match the authorization procedure.
+CLM0002693,R8,Procedure mismatch,High,PRV036,20856.63,Claim procedure code does not match the authorization procedure.
+CLM0002936,R8,Procedure mismatch,High,PRV012,19688.96,Claim procedure code does not match the authorization procedure.
+CLM0003049,R8,Procedure mismatch,High,PRV011,111844.83,Claim procedure code does not match the authorization procedure.
+CLM0003217,R8,Procedure mismatch,High,PRV010,991.21,Claim procedure code does not match the authorization procedure.
+CLM0003141,R8,Procedure mismatch,High,PRV034,84521.09,Claim procedure code does not match the authorization procedure.
+CLM0003266,R8,Procedure mismatch,High,PRV032,52710.89,Claim procedure code does not match the authorization procedure.
+CLM0003304,R8,Procedure mismatch,High,PRV033,3251.2,Claim procedure code does not match the authorization procedure.
+CLM0003368,R8,Procedure mismatch,High,PRV005,24855.53,Claim procedure code does not match the authorization procedure.
+CLM0003330,R8,Procedure mismatch,High,PRV010,16660.42,Claim procedure code does not match the authorization procedure.
+CLM0003455,R8,Procedure mismatch,High,PRV033,635.32,Claim procedure code does not match the authorization procedure.
+CLM0003559,R8,Procedure mismatch,High,PRV012,13844.6,Claim procedure code does not match the authorization procedure.
+CLM0003607,R8,Procedure mismatch,High,PRV020,2070.59,Claim procedure code does not match the authorization procedure.
+CLM0003716,R8,Procedure mismatch,High,PRV002,1127.62,Claim procedure code does not match the authorization procedure.
+CLM0003685,R8,Procedure mismatch,High,PRV036,15923.4,Claim procedure code does not match the authorization procedure.
+CLM0003689,R8,Procedure mismatch,High,PRV026,1162.23,Claim procedure code does not match the authorization procedure.
+CLM0003828,R8,Procedure mismatch,High,PRV013,1164.57,Claim procedure code does not match the authorization procedure.
+CLM0003824,R8,Procedure mismatch,High,PRV037,43294.33,Claim procedure code does not match the authorization procedure.
+CLM0003736,R8,Procedure mismatch,High,PRV024,58461.52,Claim procedure code does not match the authorization procedure.
+CLM0003801,R8,Procedure mismatch,High,PRV036,11117.3,Claim procedure code does not match the authorization procedure.
+CLM0003843,R8,Procedure mismatch,High,PRV016,1816.22,Claim procedure code does not match the authorization procedure.
+CLM0003880,R8,Procedure mismatch,High,PRV016,77627.17,Claim procedure code does not match the authorization procedure.
+CLM0003977,R8,Procedure mismatch,High,PRV010,36334.76,Claim procedure code does not match the authorization procedure.
+CLM0004033,R8,Procedure mismatch,High,PRV001,57585.94,Claim procedure code does not match the authorization procedure.
+CLM0004016,R8,Procedure mismatch,High,PRV039,133809.96,Claim procedure code does not match the authorization procedure.
+CLM0004092,R8,Procedure mismatch,High,PRV013,2380.48,Claim procedure code does not match the authorization procedure.
+CLM0004062,R8,Procedure mismatch,High,PRV032,32200.11,Claim procedure code does not match the authorization procedure.
+CLM0004169,R8,Procedure mismatch,High,PRV002,58968.39,Claim procedure code does not match the authorization procedure.
+CLM0004121,R8,Procedure mismatch,High,PRV005,13460.58,Claim procedure code does not match the authorization procedure.
+CLM0004116,R8,Procedure mismatch,High,PRV032,104810.83,Claim procedure code does not match the authorization procedure.
+CLM0004200,R8,Procedure mismatch,High,PRV030,236924.23,Claim procedure code does not match the authorization procedure.
+CLM0004385,R8,Procedure mismatch,High,PRV022,220211.32,Claim procedure code does not match the authorization procedure.
+CLM0004479,R8,Procedure mismatch,High,PRV011,42282.45,Claim procedure code does not match the authorization procedure.
+CLM0004523,R8,Procedure mismatch,High,PRV007,9046.8,Claim procedure code does not match the authorization procedure.
+CLM0004515,R8,Procedure mismatch,High,PRV020,27716.3,Claim procedure code does not match the authorization procedure.
+CLM0004499,R8,Procedure mismatch,High,PRV029,39673.5,Claim procedure code does not match the authorization procedure.
+CLM0004548,R8,Procedure mismatch,High,PRV002,15165.21,Claim procedure code does not match the authorization procedure.
+CLM0004636,R8,Procedure mismatch,High,PRV028,96011.71,Claim procedure code does not match the authorization procedure.
+CLM0004627,R8,Procedure mismatch,High,PRV007,22628.31,Claim procedure code does not match the authorization procedure.
+CLM0004598,R8,Procedure mismatch,High,PRV022,19337.51,Claim procedure code does not match the authorization procedure.
+CLM0004742,R8,Procedure mismatch,High,PRV032,49025.94,Claim procedure code does not match the authorization procedure.
+CLM0004709,R8,Procedure mismatch,High,PRV021,9639.69,Claim procedure code does not match the authorization procedure.
+CLM0004791,R8,Procedure mismatch,High,PRV023,69335.29,Claim procedure code does not match the authorization procedure.
+CLM0004783,R8,Procedure mismatch,High,PRV016,21174.64,Claim procedure code does not match the authorization procedure.
+CLM0004779,R8,Procedure mismatch,High,PRV038,99972.32,Claim procedure code does not match the authorization procedure.
+CLM0005093,R8,Procedure mismatch,High,PRV020,621.44,Claim procedure code does not match the authorization procedure.
+CLM0005145,R8,Procedure mismatch,High,PRV029,8531.05,Claim procedure code does not match the authorization procedure.
+CLM0005146,R8,Procedure mismatch,High,PRV010,2428.14,Claim procedure code does not match the authorization procedure.
+CLM0005283,R8,Procedure mismatch,High,PRV013,98879.5,Claim procedure code does not match the authorization procedure.
+CLM0005294,R8,Procedure mismatch,High,PRV037,112156.94,Claim procedure code does not match the authorization procedure.
+CLM0005295,R8,Procedure mismatch,High,PRV010,110666.68,Claim procedure code does not match the authorization procedure.
+CLM0005274,R8,Procedure mismatch,High,PRV022,16756.1,Claim procedure code does not match the authorization procedure.
+CLM0005319,R8,Procedure mismatch,High,PRV040,11979.38,Claim procedure code does not match the authorization procedure.
+CLM0005321,R8,Procedure mismatch,High,PRV014,174375.35,Claim procedure code does not match the authorization procedure.
+CLM0005735,R8,Procedure mismatch,High,PRV036,2666.33,Claim procedure code does not match the authorization procedure.
+CLM0005463,R8,Procedure mismatch,High,PRV036,2666.33,Claim procedure code does not match the authorization procedure.
+CLM0005407,R8,Procedure mismatch,High,PRV030,214805.38,Claim procedure code does not match the authorization procedure.
+CLM0005578,R8,Procedure mismatch,High,PRV003,355.6,Claim procedure code does not match the authorization procedure.
+CLM0005531,R8,Procedure mismatch,High,PRV021,63267.14,Claim procedure code does not match the authorization procedure.
+CLM0005694,R9,Duplicate claim,Medium,PRV015,774.39,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000022,R9,Duplicate claim,Medium,PRV015,774.39,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000148,R9,Duplicate claim,Medium,PRV012,1293.03,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005792,R9,Duplicate claim,Medium,PRV012,1293.03,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005727,R9,Duplicate claim,Medium,PRV033,14518.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005701,R9,Duplicate claim,Medium,PRV012,10476.36,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005682,R9,Duplicate claim,Medium,PRV011,2409.13,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000170,R9,Duplicate claim,Medium,PRV033,14518.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000142,R9,Duplicate claim,Medium,PRV012,10476.36,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000117,R9,Duplicate claim,Medium,PRV011,2409.13,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000256,R9,Duplicate claim,Medium,PRV002,711.32,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000251,R9,Duplicate claim,Medium,PRV003,9693.5,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005775,R9,Duplicate claim,Medium,PRV002,711.32,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005774,R9,Duplicate claim,Medium,PRV003,9693.5,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005744,R9,Duplicate claim,Medium,PRV030,14942.5,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000223,R9,Duplicate claim,Medium,PRV030,14942.5,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000355,R9,Duplicate claim,Medium,PRV010,1948.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005788,R9,Duplicate claim,Medium,PRV020,944.91,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005793,R9,Duplicate claim,Medium,PRV010,1948.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000360,R9,Duplicate claim,Medium,PRV020,944.91,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000448,R9,Duplicate claim,Medium,PRV028,43015.18,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000441,R9,Duplicate claim,Medium,PRV032,802.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005713,R9,Duplicate claim,Medium,PRV028,43015.18,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005710,R9,Duplicate claim,Medium,PRV032,802.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005700,R9,Duplicate claim,Medium,PRV012,1170.46,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000387,R9,Duplicate claim,Medium,PRV012,1170.46,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005697,R9,Duplicate claim,Medium,PRV030,3203.35,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000504,R9,Duplicate claim,Medium,PRV030,3203.35,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000637,R9,Duplicate claim,Medium,PRV040,777.61,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005702,R9,Duplicate claim,Medium,PRV040,777.61,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005684,R9,Duplicate claim,Medium,PRV037,137193.09,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000583,R9,Duplicate claim,Medium,PRV037,137193.09,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005768,R9,Duplicate claim,Medium,PRV033,2657.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000668,R9,Duplicate claim,Medium,PRV033,2657.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005732,R9,Duplicate claim,Medium,PRV001,1484.38,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000785,R9,Duplicate claim,Medium,PRV001,1484.38,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005794,R9,Duplicate claim,Medium,PRV001,591.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000809,R9,Duplicate claim,Medium,PRV001,591.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005692,R9,Duplicate claim,Medium,PRV026,827.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000928,R9,Duplicate claim,Medium,PRV026,827.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005720,R9,Duplicate claim,Medium,PRV006,531.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005726,R9,Duplicate claim,Medium,PRV008,191722.26,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000882,R9,Duplicate claim,Medium,PRV006,531.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000900,R9,Duplicate claim,Medium,PRV008,191722.26,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005736,R9,Duplicate claim,Medium,PRV023,11804.56,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001006,R9,Duplicate claim,Medium,PRV023,11804.56,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001126,R9,Duplicate claim,Medium,PRV026,745.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005765,R9,Duplicate claim,Medium,PRV026,745.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001228,R9,Duplicate claim,Medium,PRV007,581.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005783,R9,Duplicate claim,Medium,PRV030,1704.54,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005731,R9,Duplicate claim,Medium,PRV007,581.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001186,R9,Duplicate claim,Medium,PRV030,1704.54,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001311,R9,Duplicate claim,Medium,PRV037,1760.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001310,R9,Duplicate claim,Medium,PRV035,523.92,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005795,R9,Duplicate claim,Medium,PRV018,8208.32,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005759,R9,Duplicate claim,Medium,PRV012,33108.3,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005743,R9,Duplicate claim,Medium,PRV019,17750.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005709,R9,Duplicate claim,Medium,PRV037,1760.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005799,R9,Duplicate claim,Medium,PRV035,523.92,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001297,R9,Duplicate claim,Medium,PRV012,33108.3,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001241,R9,Duplicate claim,Medium,PRV019,17750.93,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001290,R9,Duplicate claim,Medium,PRV018,8208.32,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005797,R9,Duplicate claim,Medium,PRV015,12225.46,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005771,R9,Duplicate claim,Medium,PRV039,3986.1,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005737,R9,Duplicate claim,Medium,PRV014,1153.41,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005693,R9,Duplicate claim,Medium,PRV020,1791.88,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001425,R9,Duplicate claim,Medium,PRV020,1791.88,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001382,R9,Duplicate claim,Medium,PRV015,12225.46,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001386,R9,Duplicate claim,Medium,PRV014,1153.41,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001380,R9,Duplicate claim,Medium,PRV039,3986.1,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005687,R9,Duplicate claim,Medium,PRV033,355.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005757,R9,Duplicate claim,Medium,PRV036,1178.73,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001454,R9,Duplicate claim,Medium,PRV033,355.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001464,R9,Duplicate claim,Medium,PRV036,1178.73,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005722,R9,Duplicate claim,Medium,PRV015,9620.7,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005785,R9,Duplicate claim,Medium,PRV023,787.62,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001529,R9,Duplicate claim,Medium,PRV023,787.62,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001579,R9,Duplicate claim,Medium,PRV015,9620.7,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001692,R9,Duplicate claim,Medium,PRV040,2842.81,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005681,R9,Duplicate claim,Medium,PRV030,2077.51,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005779,R9,Duplicate claim,Medium,PRV019,2175.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005706,R9,Duplicate claim,Medium,PRV027,110361.23,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005691,R9,Duplicate claim,Medium,PRV040,2842.81,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001684,R9,Duplicate claim,Medium,PRV019,2175.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001698,R9,Duplicate claim,Medium,PRV030,2077.51,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001652,R9,Duplicate claim,Medium,PRV027,110361.23,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005760,R9,Duplicate claim,Medium,PRV005,1632.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001732,R9,Duplicate claim,Medium,PRV005,1632.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005695,R9,Duplicate claim,Medium,PRV038,1427.03,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001832,R9,Duplicate claim,Medium,PRV038,1427.03,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005755,R9,Duplicate claim,Medium,PRV001,10641.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0001942,R9,Duplicate claim,Medium,PRV001,10641.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005778,R9,Duplicate claim,Medium,PRV013,2351.19,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005738,R9,Duplicate claim,Medium,PRV019,1676.94,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005787,R9,Duplicate claim,Medium,PRV027,994.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005789,R9,Duplicate claim,Medium,PRV038,2138.01,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002038,R9,Duplicate claim,Medium,PRV019,1676.94,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002044,R9,Duplicate claim,Medium,PRV038,2138.01,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002041,R9,Duplicate claim,Medium,PRV013,2351.19,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002076,R9,Duplicate claim,Medium,PRV027,994.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005791,R9,Duplicate claim,Medium,PRV003,1077.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002207,R9,Duplicate claim,Medium,PRV003,1077.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002352,R9,Duplicate claim,Medium,PRV002,967.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005747,R9,Duplicate claim,Medium,PRV020,7412.95,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005748,R9,Duplicate claim,Medium,PRV002,967.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002320,R9,Duplicate claim,Medium,PRV020,7412.95,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005769,R9,Duplicate claim,Medium,PRV009,1080.19,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005729,R9,Duplicate claim,Medium,PRV034,1581.65,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002403,R9,Duplicate claim,Medium,PRV009,1080.19,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002424,R9,Duplicate claim,Medium,PRV034,1581.65,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005733,R9,Duplicate claim,Medium,PRV017,1407.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005753,R9,Duplicate claim,Medium,PRV012,1096.36,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005714,R9,Duplicate claim,Medium,PRV036,7384.16,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005728,R9,Duplicate claim,Medium,PRV037,529.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002620,R9,Duplicate claim,Medium,PRV036,7384.16,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002633,R9,Duplicate claim,Medium,PRV012,1096.36,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002619,R9,Duplicate claim,Medium,PRV037,529.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002618,R9,Duplicate claim,Medium,PRV017,1407.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005689,R9,Duplicate claim,Medium,PRV013,39424.66,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002653,R9,Duplicate claim,Medium,PRV013,39424.66,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005686,R9,Duplicate claim,Medium,PRV005,671.39,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005796,R9,Duplicate claim,Medium,PRV009,1693.27,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002757,R9,Duplicate claim,Medium,PRV009,1693.27,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002740,R9,Duplicate claim,Medium,PRV005,671.39,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005746,R9,Duplicate claim,Medium,PRV022,2625.43,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002904,R9,Duplicate claim,Medium,PRV022,2625.43,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005703,R9,Duplicate claim,Medium,PRV014,2409.28,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005723,R9,Duplicate claim,Medium,PRV030,517.67,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005751,R9,Duplicate claim,Medium,PRV003,516.44,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003007,R9,Duplicate claim,Medium,PRV014,2409.28,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002943,R9,Duplicate claim,Medium,PRV030,517.67,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0002991,R9,Duplicate claim,Medium,PRV003,516.44,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005762,R9,Duplicate claim,Medium,PRV032,1336.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005704,R9,Duplicate claim,Medium,PRV003,1257.35,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003033,R9,Duplicate claim,Medium,PRV003,1257.35,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003015,R9,Duplicate claim,Medium,PRV032,1336.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005745,R9,Duplicate claim,Medium,PRV008,16948.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005800,R9,Duplicate claim,Medium,PRV005,1536.14,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003169,R9,Duplicate claim,Medium,PRV005,1536.14,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003199,R9,Duplicate claim,Medium,PRV008,16948.37,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003320,R9,Duplicate claim,Medium,PRV031,19450.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005688,R9,Duplicate claim,Medium,PRV031,19450.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005699,R9,Duplicate claim,Medium,PRV025,104133.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003265,R9,Duplicate claim,Medium,PRV025,104133.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005784,R9,Duplicate claim,Medium,PRV018,417.67,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003423,R9,Duplicate claim,Medium,PRV022,118497.63,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005715,R9,Duplicate claim,Medium,PRV028,66934.3,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005712,R9,Duplicate claim,Medium,PRV017,55113.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005772,R9,Duplicate claim,Medium,PRV033,532.96,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005786,R9,Duplicate claim,Medium,PRV022,118497.63,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003360,R9,Duplicate claim,Medium,PRV018,417.67,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003328,R9,Duplicate claim,Medium,PRV028,66934.3,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003417,R9,Duplicate claim,Medium,PRV017,55113.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003408,R9,Duplicate claim,Medium,PRV033,532.96,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005717,R9,Duplicate claim,Medium,PRV016,13437.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003446,R9,Duplicate claim,Medium,PRV016,13437.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005756,R9,Duplicate claim,Medium,PRV016,13773.27,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003561,R9,Duplicate claim,Medium,PRV016,13773.27,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005766,R9,Duplicate claim,Medium,PRV024,2187.72,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005718,R9,Duplicate claim,Medium,PRV022,3642.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005750,R9,Duplicate claim,Medium,PRV020,476.4,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005705,R9,Duplicate claim,Medium,PRV026,2034.84,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003769,R9,Duplicate claim,Medium,PRV022,3642.74,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003808,R9,Duplicate claim,Medium,PRV024,2187.72,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003811,R9,Duplicate claim,Medium,PRV020,476.4,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003795,R9,Duplicate claim,Medium,PRV026,2034.84,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005752,R9,Duplicate claim,Medium,PRV039,2232.11,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003835,R9,Duplicate claim,Medium,PRV039,2232.11,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005696,R9,Duplicate claim,Medium,PRV032,790.79,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003914,R9,Duplicate claim,Medium,PRV032,790.79,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005685,R9,Duplicate claim,Medium,PRV020,1716.72,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0003958,R9,Duplicate claim,Medium,PRV020,1716.72,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005741,R9,Duplicate claim,Medium,PRV037,3908.04,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005707,R9,Duplicate claim,Medium,PRV040,14398.55,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004104,R9,Duplicate claim,Medium,PRV037,3908.04,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004030,R9,Duplicate claim,Medium,PRV040,14398.55,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005725,R9,Duplicate claim,Medium,PRV026,107112.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005730,R9,Duplicate claim,Medium,PRV025,15764.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005763,R9,Duplicate claim,Medium,PRV013,241879.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004180,R9,Duplicate claim,Medium,PRV025,15764.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004178,R9,Duplicate claim,Medium,PRV026,107112.42,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004135,R9,Duplicate claim,Medium,PRV013,241879.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005724,R9,Duplicate claim,Medium,PRV012,1136.08,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004266,R9,Duplicate claim,Medium,PRV012,1136.08,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005708,R9,Duplicate claim,Medium,PRV023,17625.24,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005790,R9,Duplicate claim,Medium,PRV008,2026.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005758,R9,Duplicate claim,Medium,PRV012,1527.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005683,R9,Duplicate claim,Medium,PRV012,1814.14,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004339,R9,Duplicate claim,Medium,PRV008,2026.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004330,R9,Duplicate claim,Medium,PRV012,1527.9,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004308,R9,Duplicate claim,Medium,PRV023,17625.24,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004345,R9,Duplicate claim,Medium,PRV012,1814.14,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005719,R9,Duplicate claim,Medium,PRV021,1795.82,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005711,R9,Duplicate claim,Medium,PRV009,61511.56,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005761,R9,Duplicate claim,Medium,PRV040,927.92,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005740,R9,Duplicate claim,Medium,PRV018,22798.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004524,R9,Duplicate claim,Medium,PRV040,927.92,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004533,R9,Duplicate claim,Medium,PRV018,22798.64,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004577,R9,Duplicate claim,Medium,PRV009,61511.56,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004557,R9,Duplicate claim,Medium,PRV021,1795.82,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005782,R9,Duplicate claim,Medium,PRV010,36903.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004701,R9,Duplicate claim,Medium,PRV010,36903.87,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005776,R9,Duplicate claim,Medium,PRV027,72256.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005739,R9,Duplicate claim,Medium,PRV005,1191.21,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004836,R9,Duplicate claim,Medium,PRV005,1191.21,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004815,R9,Duplicate claim,Medium,PRV027,72256.83,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005690,R9,Duplicate claim,Medium,PRV035,1318.11,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005770,R9,Duplicate claim,Medium,PRV030,544.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004863,R9,Duplicate claim,Medium,PRV035,1318.11,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004888,R9,Duplicate claim,Medium,PRV030,544.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005767,R9,Duplicate claim,Medium,PRV039,2812.95,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0004983,R9,Duplicate claim,Medium,PRV039,2812.95,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005764,R9,Duplicate claim,Medium,PRV001,1230.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005140,R9,Duplicate claim,Medium,PRV001,1230.22,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005780,R9,Duplicate claim,Medium,PRV034,1022.58,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005798,R9,Duplicate claim,Medium,PRV003,1272.6,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005207,R9,Duplicate claim,Medium,PRV003,1272.6,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005276,R9,Duplicate claim,Medium,PRV034,1022.58,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005742,R9,Duplicate claim,Medium,PRV006,215425.96,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005716,R9,Duplicate claim,Medium,PRV032,2207.53,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005376,R9,Duplicate claim,Medium,PRV006,215425.96,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005345,R9,Duplicate claim,Medium,PRV032,2207.53,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005754,R9,Duplicate claim,Medium,PRV005,91294.94,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005777,R9,Duplicate claim,Medium,PRV033,107977.66,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005735,R9,Duplicate claim,Medium,PRV036,2666.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005773,R9,Duplicate claim,Medium,PRV016,430.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005465,R9,Duplicate claim,Medium,PRV016,430.25,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005463,R9,Duplicate claim,Medium,PRV036,2666.33,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005472,R9,Duplicate claim,Medium,PRV005,91294.94,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005486,R9,Duplicate claim,Medium,PRV033,107977.66,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005698,R9,Duplicate claim,Medium,PRV028,1491.57,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005492,R9,Duplicate claim,Medium,PRV028,1491.57,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005734,R9,Duplicate claim,Medium,PRV002,179328.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005523,R9,Duplicate claim,Medium,PRV002,179328.78,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005749,R9,Duplicate claim,Medium,PRV020,807.51,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0005587,R9,Duplicate claim,Medium,PRV020,807.51,"Another claim has the same member, provider, procedure, date, and amount."
+CLM0000042,R10,Amount out of range,Medium,PRV009,190146.01,Billed amount is more than twice the procedure's typical maximum.
+CLM0005744,R10,Amount out of range,Medium,PRV030,14942.5,Billed amount is more than twice the procedure's typical maximum.
+CLM0000293,R10,Amount out of range,Medium,PRV024,94366.59,Billed amount is more than twice the procedure's typical maximum.
+CLM0000279,R10,Amount out of range,Medium,PRV017,11032.8,Billed amount is more than twice the procedure's typical maximum.
+CLM0000193,R10,Amount out of range,Medium,PRV022,19361.91,Billed amount is more than twice the procedure's typical maximum.
+CLM0000223,R10,Amount out of range,Medium,PRV030,14942.5,Billed amount is more than twice the procedure's typical maximum.
+CLM0000366,R10,Amount out of range,Medium,PRV032,138325.58,Billed amount is more than twice the procedure's typical maximum.
+CLM0000330,R10,Amount out of range,Medium,PRV038,701544.76,Billed amount is more than twice the procedure's typical maximum.
+CLM0000457,R10,Amount out of range,Medium,PRV008,116442.43,Billed amount is more than twice the procedure's typical maximum.
+CLM0000399,R10,Amount out of range,Medium,PRV028,713063.9,Billed amount is more than twice the procedure's typical maximum.
+CLM0000410,R10,Amount out of range,Medium,PRV040,159801.49,Billed amount is more than twice the procedure's typical maximum.
+CLM0000537,R10,Amount out of range,Medium,PRV028,9557.59,Billed amount is more than twice the procedure's typical maximum.
+CLM0000547,R10,Amount out of range,Medium,PRV032,61124.85,Billed amount is more than twice the procedure's typical maximum.
+CLM0000566,R10,Amount out of range,Medium,PRV022,17213.46,Billed amount is more than twice the procedure's typical maximum.
+CLM0000564,R10,Amount out of range,Medium,PRV021,65288.72,Billed amount is more than twice the procedure's typical maximum.
+CLM0000494,R10,Amount out of range,Medium,PRV005,13291.14,Billed amount is more than twice the procedure's typical maximum.
+CLM0000489,R10,Amount out of range,Medium,PRV001,78132.46,Billed amount is more than twice the procedure's typical maximum.
+CLM0000480,R10,Amount out of range,Medium,PRV029,10425.1,Billed amount is more than twice the procedure's typical maximum.
+CLM0000512,R10,Amount out of range,Medium,PRV022,135372.34,Billed amount is more than twice the procedure's typical maximum.
+CLM0000585,R10,Amount out of range,Medium,PRV004,7137.78,Billed amount is more than twice the procedure's typical maximum.
+CLM0000703,R10,Amount out of range,Medium,PRV014,12402.17,Billed amount is more than twice the procedure's typical maximum.
+CLM0000941,R10,Amount out of range,Medium,PRV027,71887.9,Billed amount is more than twice the procedure's typical maximum.
+CLM0000918,R10,Amount out of range,Medium,PRV016,67703.4,Billed amount is more than twice the procedure's typical maximum.
+CLM0000986,R10,Amount out of range,Medium,PRV037,9873.17,Billed amount is more than twice the procedure's typical maximum.
+CLM0000969,R10,Amount out of range,Medium,PRV004,67112.47,Billed amount is more than twice the procedure's typical maximum.
+CLM0001107,R10,Amount out of range,Medium,PRV008,11873.81,Billed amount is more than twice the procedure's typical maximum.
+CLM0001413,R10,Amount out of range,Medium,PRV031,143907.45,Billed amount is more than twice the procedure's typical maximum.
+CLM0001504,R10,Amount out of range,Medium,PRV033,7834.43,Billed amount is more than twice the procedure's typical maximum.
+CLM0001453,R10,Amount out of range,Medium,PRV025,5818.6,Billed amount is more than twice the procedure's typical maximum.
+CLM0001708,R10,Amount out of range,Medium,PRV027,3905.29,Billed amount is more than twice the procedure's typical maximum.
+CLM0001704,R10,Amount out of range,Medium,PRV006,910726.22,Billed amount is more than twice the procedure's typical maximum.
+CLM0001663,R10,Amount out of range,Medium,PRV025,421225.93,Billed amount is more than twice the procedure's typical maximum.
+CLM0001738,R10,Amount out of range,Medium,PRV002,397582.06,Billed amount is more than twice the procedure's typical maximum.
+CLM0001907,R10,Amount out of range,Medium,PRV035,11926.53,Billed amount is more than twice the procedure's typical maximum.
+CLM0001904,R10,Amount out of range,Medium,PRV017,90124.13,Billed amount is more than twice the procedure's typical maximum.
+CLM0002180,R10,Amount out of range,Medium,PRV004,116824.44,Billed amount is more than twice the procedure's typical maximum.
+CLM0002119,R10,Amount out of range,Medium,PRV032,9264.57,Billed amount is more than twice the procedure's typical maximum.
+CLM0002345,R10,Amount out of range,Medium,PRV020,6447.09,Billed amount is more than twice the procedure's typical maximum.
+CLM0002317,R10,Amount out of range,Medium,PRV025,7774.08,Billed amount is more than twice the procedure's typical maximum.
+CLM0002562,R10,Amount out of range,Medium,PRV038,3766.67,Billed amount is more than twice the procedure's typical maximum.
+CLM0002661,R10,Amount out of range,Medium,PRV011,21541.99,Billed amount is more than twice the procedure's typical maximum.
+CLM0002687,R10,Amount out of range,Medium,PRV022,161590.83,Billed amount is more than twice the procedure's typical maximum.
+CLM0002686,R10,Amount out of range,Medium,PRV003,422456.76,Billed amount is more than twice the procedure's typical maximum.
+CLM0002998,R10,Amount out of range,Medium,PRV003,8353.45,Billed amount is more than twice the procedure's typical maximum.
+CLM0002933,R10,Amount out of range,Medium,PRV031,2869.35,Billed amount is more than twice the procedure's typical maximum.
+CLM0002929,R10,Amount out of range,Medium,PRV004,80190.77,Billed amount is more than twice the procedure's typical maximum.
+CLM0002987,R10,Amount out of range,Medium,PRV040,375299.2,Billed amount is more than twice the procedure's typical maximum.
+CLM0003039,R10,Amount out of range,Medium,PRV026,10820.48,Billed amount is more than twice the procedure's typical maximum.
+CLM0003215,R10,Amount out of range,Medium,PRV038,89705.47,Billed amount is more than twice the procedure's typical maximum.
+CLM0003141,R10,Amount out of range,Medium,PRV034,84521.09,Billed amount is more than twice the procedure's typical maximum.
+CLM0003275,R10,Amount out of range,Medium,PRV037,15647.61,Billed amount is more than twice the procedure's typical maximum.
+CLM0003401,R10,Amount out of range,Medium,PRV007,86565.99,Billed amount is more than twice the procedure's typical maximum.
+CLM0003451,R10,Amount out of range,Medium,PRV001,8173.69,Billed amount is more than twice the procedure's typical maximum.
+CLM0003568,R10,Amount out of range,Medium,PRV032,232451.99,Billed amount is more than twice the procedure's typical maximum.
+CLM0003743,R10,Amount out of range,Medium,PRV019,13098.69,Billed amount is more than twice the procedure's typical maximum.
+CLM0003880,R10,Amount out of range,Medium,PRV016,77627.17,Billed amount is more than twice the procedure's typical maximum.
+CLM0003910,R10,Amount out of range,Medium,PRV025,17237.08,Billed amount is more than twice the procedure's typical maximum.
+CLM0004033,R10,Amount out of range,Medium,PRV001,57585.94,Billed amount is more than twice the procedure's typical maximum.
+CLM0004046,R10,Amount out of range,Medium,PRV039,4617.28,Billed amount is more than twice the procedure's typical maximum.
+CLM0004122,R10,Amount out of range,Medium,PRV012,11045.12,Billed amount is more than twice the procedure's typical maximum.
+CLM0004268,R10,Amount out of range,Medium,PRV033,591815.15,Billed amount is more than twice the procedure's typical maximum.
+CLM0004384,R10,Amount out of range,Medium,PRV019,142108.87,Billed amount is more than twice the procedure's typical maximum.
+CLM0004427,R10,Amount out of range,Medium,PRV006,63927.33,Billed amount is more than twice the procedure's typical maximum.
+CLM0004440,R10,Amount out of range,Medium,PRV025,11347.79,Billed amount is more than twice the procedure's typical maximum.
+CLM0004420,R10,Amount out of range,Medium,PRV034,4716.81,Billed amount is more than twice the procedure's typical maximum.
+CLM0004512,R10,Amount out of range,Medium,PRV025,9318.22,Billed amount is more than twice the procedure's typical maximum.
+CLM0004575,R10,Amount out of range,Medium,PRV029,7936.19,Billed amount is more than twice the procedure's typical maximum.
+CLM0004723,R10,Amount out of range,Medium,PRV031,9281.01,Billed amount is more than twice the procedure's typical maximum.
+CLM0004805,R10,Amount out of range,Medium,PRV039,5191.95,Billed amount is more than twice the procedure's typical maximum.
+CLM0004809,R10,Amount out of range,Medium,PRV001,3136.21,Billed amount is more than twice the procedure's typical maximum.
+CLM0004791,R10,Amount out of range,Medium,PRV023,69335.29,Billed amount is more than twice the procedure's typical maximum.
+CLM0004788,R10,Amount out of range,Medium,PRV023,5052.06,Billed amount is more than twice the procedure's typical maximum.
+CLM0004842,R10,Amount out of range,Medium,PRV032,15956.51,Billed amount is more than twice the procedure's typical maximum.
+CLM0004967,R10,Amount out of range,Medium,PRV018,5154.26,Billed amount is more than twice the procedure's typical maximum.
+CLM0005144,R10,Amount out of range,Medium,PRV016,524273.69,Billed amount is more than twice the procedure's typical maximum.
+CLM0005149,R10,Amount out of range,Medium,PRV003,3707.9,Billed amount is more than twice the procedure's typical maximum.
+CLM0005283,R10,Amount out of range,Medium,PRV013,98879.5,Billed amount is more than twice the procedure's typical maximum.
+CLM0005251,R10,Amount out of range,Medium,PRV003,16935.2,Billed amount is more than twice the procedure's typical maximum.
+CLM0005454,R10,Amount out of range,Medium,PRV006,8021.03,Billed amount is more than twice the procedure's typical maximum.
+CLM0005483,R10,Amount out of range,Medium,PRV005,514613.87,Billed amount is more than twice the procedure's typical maximum.
+CLM0005481,R10,Amount out of range,Medium,PRV035,18205.88,Billed amount is more than twice the procedure's typical maximum.
+CLM0005420,R10,Amount out of range,Medium,PRV001,221847.16,Billed amount is more than twice the procedure's typical maximum.
+CLM0005424,R10,Amount out of range,Medium,PRV037,5794.14,Billed amount is more than twice the procedure's typical maximum.
+CLM0005551,R10,Amount out of range,Medium,PRV036,1151387.52,Billed amount is more than twice the procedure's typical maximum.
+CLM0005574,R10,Amount out of range,Medium,PRV008,15803.55,Billed amount is more than twice the procedure's typical maximum.
+CLM0005576,R10,Amount out of range,Medium,PRV032,4611.88,Billed amount is more than twice the procedure's typical maximum.
+CLM0005665,R10,Amount out of range,Medium,PRV006,24715.7,Billed amount is more than twice the procedure's typical maximum.
