@@ -1,0 +1,11 @@
+batch_id,anomaly_score,anomaly_status,abnormal_patterns,severity,alert
+B101,-0.035865,Normal,None,Low,No significant abnormal pattern detected
+B102,0.014798,Normal,None,Low,No significant abnormal pattern detected
+B103,-0.132173,Anomaly,"Major row-count drop, Late file arrival, Slow processing",High,"Critical anomaly detected: Major row-count drop, Late file arrival, Slow processing"
+B104,-0.051142,Normal,None,Low,No significant abnormal pattern detected
+B105,-0.080942,Normal,"Late file arrival, Slow processing",Medium,"Warning: Late file arrival, Slow processing"
+B106,-0.091729,Normal,None,Low,No significant abnormal pattern detected
+B107,-0.132173,Anomaly,"Major row-count drop, Late file arrival, Slow processing",High,"Critical anomaly detected: Major row-count drop, Late file arrival, Slow processing"
+B108,-0.004038,Normal,None,Low,No significant abnormal pattern detected
+B109,-0.005142,Normal,None,Low,No significant abnormal pattern detected
+B110,-0.132173,Anomaly,"Major row-count drop, Late file arrival, Slow processing",High,"Critical anomaly detected: Major row-count drop, Late file arrival, Slow processing"
