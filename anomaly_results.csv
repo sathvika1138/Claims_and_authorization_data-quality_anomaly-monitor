@@ -1,0 +1,11 @@
+batch_id,expected_arrival,actual_arrival,expected_rows,actual_rows,processing_time_min,sla_limit_min,invalid_feature_values,arrival_delay_min,row_difference,sla_ratio,duplicate_batch_id,anomaly_score,anomaly_threshold,predicted_anomaly,anomaly_prediction,predicted_status,anomaly_status
+B101,2026-12-20 09:00,2026-12-20 09:02,1000.0,1000.0,2.0,10.0,False,2.0,0.0,0.2,False,-0.035865,-0.094075,0,1,Normal,Normal
+B102,2026-12-20 10:00,2026-12-20 10:01,1000.0,980.0,3.0,10.0,False,1.0,20.0,0.3,False,0.014798,-0.094075,0,1,Normal,Normal
+B103,2026-12-20 11:00,2026-12-20 12:30,1000.0,300.0,25.0,10.0,False,90.0,700.0,2.5,False,-0.132173,-0.094075,1,-1,Anomaly,Anomaly
+B104,2026-12-20 13:00,2026-12-20 13:02,1200.0,1180.0,4.0,10.0,False,2.0,20.0,0.4,False,-0.051142,-0.094075,0,1,Normal,Normal
+B105,2026-12-20 14:00,2026-12-20 15:00,1000.0,950.0,18.0,10.0,False,60.0,50.0,1.8,False,-0.080942,-0.094075,0,1,Normal,Normal
+B106,2026-12-20 16:00,2026-12-20 16:01,1500.0,1490.0,3.0,10.0,False,1.0,10.0,0.3,False,-0.091729,-0.094075,0,1,Normal,Normal
+B107,2026-12-20 17:00,2026-12-20 17:45,1000.0,400.0,30.0,10.0,False,45.0,600.0,3.0,False,-0.132173,-0.094075,1,-1,Anomaly,Anomaly
+B108,2026-12-20 18:00,2026-12-20 18:02,1100.0,1090.0,2.0,10.0,False,2.0,10.0,0.2,False,-0.004038,-0.094075,0,1,Normal,Normal
+B109,2026-12-20 19:00,2026-12-20 19:01,900.0,890.0,3.0,10.0,False,1.0,10.0,0.3,False,-0.005142,-0.094075,0,1,Normal,Normal
+B110,2026-12-20 20:00,2026-12-20 21:00,1000.0,500.0,40.0,10.0,False,60.0,500.0,4.0,False,-0.132173,-0.094075,1,-1,Anomaly,Anomaly
